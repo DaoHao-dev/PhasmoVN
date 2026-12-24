@@ -1,0 +1,73 @@
+PhasmoVN • Vietnamese translation for Phasmophobia
+Windows x64 • Steam build 27442193
+
+BEFORE YOU START
+
+PhasmoVN is an unofficial community project. It modifies a game file.
+Modifying game files can result in a multiplayer ban. Use this patch only
+in single-player. Restore the original file before playing online.
+https://www.kineticgames.co.uk/code-of-conduct
+
+You need the supported Steam build, about 1.8 GB of free space on the game
+drive and the Windows .NET Framework. You can install or remove the patch
+offline. The launcher does not install any fonts in Windows.
+
+LAUNCHER LANGUAGE
+
+The launcher starts in English. Select Tiếng Việt in the upper right to
+switch to Vietnamese. Select English to switch back. This preference is
+saved locally and does not change the translation installed in the game.
+
+INSTALL THE TRANSLATION
+
+1. Close Phasmophobia and wait for any Steam updates to finish.
+2. Extract the release ZIP and run the launcher.
+3. Open Settings (Cài đặt). If the game is missing, choose Browse
+   (Chọn thư mục) and select Phasmophobia.exe in the game folder.
+4. Choose a translation mode and review the confirmation. The launcher
+   checks the game file and saves the original before applying the patch.
+   Leave the game closed and the computer on until this finishes.
+5. Press Esc or use the back arrow. Select Play on Steam (Chơi qua Steam).
+   In the game, set the text language to English. The patch replaces the
+   English text with Vietnamese. It does not add a language menu entry.
+
+TRANSLATION MODES
+
+• Sổ Tay Việt adds a handwritten fallback font for Vietnamese accents.
+  Hover over the button for a sample. The fallback covers missing glyphs
+  in the dynamic Caveat font. Some screens use other fonts.
+• Original font (Có dấu · phông cũ) keeps Vietnamese accents and uses the
+  game's fonts. To remove Sổ Tay Việt while keeping the accented text,
+  select Use original font (Dùng phông cũ).
+• No accents (Không dấu) removes Vietnamese diacritics if some characters
+  still fail to display.
+
+The patch changes 2,489 text entries. Proper names, ghost types, voice
+commands, key names and some symbols remain unchanged. Audio and voice
+recognition are unaffected. Text inside images, legal notices and downloaded
+content may still appear in English. Some descriptions are shortened.
+
+RESTORE THE ORIGINAL GAME
+
+Close the game. Open Settings and select Restore original (Khôi phục bản gốc).
+The launcher verifies the backup using SHA-256 before restoring it.
+Keep this file in your game folder while you use the translation.
+
+PhasmoVN_Backup\27442193\resources.assets.bak
+
+If Steam updates the game, a write is interrupted or you see a file mismatch,
+use Steam → Library → Phasmophobia → Properties → Installed Files →
+Verify integrity of game files. Never copy an old backup over a new build.
+
+APPEARANCE
+
+Use the left and right arrows on the home page to change scenes. The wave
+icon toggles rain and transitions. The launcher uses artwork from your Steam
+library when available. CAM and the clock are decorative. The launcher does
+not access a camera. Display preferences are saved under %LOCALAPPDATA%\PhasmoVN.
+
+FONT CREDITS
+
+Sổ Tay Việt is derived from Caveat by The Caveat Project Authors and is
+distributed under the SIL Open Font License 1.1. See OFL-Caveat.txt.
+https://github.com/google/fonts/tree/main/ofl/caveat

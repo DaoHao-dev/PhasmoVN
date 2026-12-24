@@ -1,7 +1,10 @@
-﻿PHASMOPHOBIA  /  VIỆT HÓA CÁ NHÂN
-Windows x64 • Steam 27442193 • Bản 2.2
+PHASMOPHOBIA  /  VIỆT HÓA CÁ NHÂN
+Windows x64 • Steam 27442193 • Bản 2.3
 
-Mở PhasmoVN-2.2.exe. Ứng dụng dùng .NET Framework của Windows, không cần Python hay mạng để cài hoặc gỡ bản dịch.
+Mở PhasmoVN-2.3.exe. Ứng dụng dùng .NET Framework của Windows, không cần Python hay mạng để cài hoặc gỡ bản dịch.
+
+NGÔN NGỮ LAUNCHER
+Launcher mặc định dùng tiếng Anh. Bấm Tiếng Việt ở góc trên bên phải để chuyển sang tiếng Việt. Bấm English để đổi lại. Launcher ghi nhớ lựa chọn này và không thay đổi bản dịch trong game khi đổi ngôn ngữ giao diện.
 
 TRANG CHÍNH VÀ CÀI ĐẶT
 Bấm “Cài đặt” cạnh “Chơi qua Steam” để xem trạng thái bản dịch, chọn phông, kiểm tra thư mục game hoặc khôi phục bản gốc. Bấm mũi tên ở góc trên bên trái hoặc nhấn Esc để quay lại. Trong khi launcher ghi tệp, hãy đợi thao tác hoàn tất.
@@ -20,7 +23,7 @@ CÀI VÀ CHƠI
 2. Mở “Cài đặt”. Launcher tự tìm thư mục game. Nếu cần, bấm “Chọn thư mục” và chọn Phasmophobia.exe.
 3. Chọn “Sổ Tay Việt” để dùng bản có dấu với phông viết tay bổ sung. Rê chuột lên nút để xem mẫu trước khi cài. Khi hiện “Tiếng Việt · Sổ Tay Việt”, phông mới đã được thêm vào game.
 4. Nhấn Esc để về trang chính, rồi bấm “Chơi qua Steam”. Trong phần chọn ngôn ngữ văn bản của game, dùng English. Bản dịch thay nội dung của cột tiếng Anh, không tạo mục ngôn ngữ mới.
-5. Để bỏ phông bổ sung và giữ bản dịch có dấu, đóng game rồi chọn “Dùng phông cũ”. Nút “Không dấu” dùng cho trường hợp màn hình nào đó vẫn lỗi chữ. Luôn dùng launcher 2.2 để khôi phục sau khi chọn Sổ Tay Việt.
+5. Để bỏ phông bổ sung và giữ bản dịch có dấu, đóng game rồi chọn “Dùng phông cũ”. Nút “Không dấu” dùng cho trường hợp màn hình nào đó vẫn lỗi chữ. Luôn dùng launcher 2.3 để khôi phục sau khi chọn Sổ Tay Việt.
 
 PHÔNG SỔ TAY VIỆT
 Phông này bổ sung 80 chữ tiếng Việt vào Caveat đậm 600. Bản vá thêm phông dự phòng trong resources.assets cho Caveat-Variable Dynamic. Các chữ có sẵn trong phông chính của game vẫn được ưu tiên. Màn hình sử dụng bộ phông riêng có thể vẫn lỗi. Không cần cài TTF vào Windows.

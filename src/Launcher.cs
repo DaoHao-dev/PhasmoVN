@@ -27,33 +27,33 @@ partial class Launcher {
         bool patched=mode==Mode.Viet||mode==Mode.Plain||mode==Mode.Hand;
         bool known=mode==Mode.Original||patched;
         Btn("Hand").Visibility=known?Visibility.Visible:Visibility.Collapsed;
-        Btn("Hand").Content=mode==Mode.Hand?"Dùng phông cũ":"Sổ Tay Việt";
-        Btn("Hand").ToolTip=mode==Mode.Hand?(object)"Gỡ phông Sổ Tay Việt và giữ bản dịch có dấu.":handPreview;
+        Btn("Hand").Content=mode==Mode.Hand?Ui.Text("Dùng phông cũ","Use original font"):"Sổ Tay Việt";
+        Btn("Hand").ToolTip=mode==Mode.Hand?(object)Ui.Text("Gỡ phông Sổ Tay Việt và giữ bản dịch có dấu.","Remove Sổ Tay Việt and keep Vietnamese accents."):handPreview;
         Btn("Hand").IsEnabled=!busy&&known;
         Btn("Apply").Visibility=(mode==Mode.Viet||mode==Mode.Hand)?Visibility.Collapsed:Visibility.Visible;
         Btn("Plain").Visibility=mode==Mode.Plain?Visibility.Collapsed:Visibility.Visible;
         Btn("Restore").Visibility=patched?Visibility.Visible:Visibility.Collapsed;
-        Btn("Apply").Content="Có dấu · phông cũ";
+        Btn("Apply").Content=Ui.Text("Có dấu · phông cũ","Original font");
         Btn("Apply").Background=Btn("Plain").Background;
         Btn("Apply").BorderBrush=Btn("Plain").BorderBrush;
         Btn("Apply").Foreground=Btn("Plain").Foreground;
-        Btn("Plain").Content="Không dấu";
+        Btn("Plain").Content=Ui.Text("Không dấu","No accents");
         Btn("Apply").Margin=new Thickness(0,0,patched?0:9,0);
         Btn("Apply").IsEnabled=Btn("Plain").IsEnabled=!busy&&known;
         Btn("Restore").IsEnabled=!busy&&patched&&File.Exists(Game.Backup(folder));
-        Btn("Play").IsEnabled=!busy;
+        Btn("Language").IsEnabled=Btn("Play").IsEnabled=!busy;
         Btn("Browse").IsEnabled=Btn("Refresh").IsEnabled=Btn("Close").IsEnabled=!busy;
     }
     void Display(){
         bool patched=mode==Mode.Viet||mode==Mode.Plain||mode==Mode.Hand;
         bool backed=File.Exists(Game.Backup(folder));
 
-        Label("Folder").Text=String.IsNullOrEmpty(folder)?"Chọn thư mục chứa Phasmophobia.exe":folder;
+        Label("Folder").Text=String.IsNullOrEmpty(folder)?Ui.Text("Chọn thư mục chứa Phasmophobia.exe","Select the folder containing Phasmophobia.exe"):folder;
         Label("Folder").ToolTip=folder;
-        Label("Status").Text=mode==Mode.Missing?"Chưa tìm thấy Phasmophobia":mode==Mode.Unknown?"Tệp game không tương thích":mode==Mode.Original?"Đang dùng bản gốc":mode==Mode.Hand?"Tiếng Việt · Sổ Tay Việt":mode==Mode.Viet?"Tiếng Việt có dấu":"Tiếng Việt không dấu";
-        Label("Hint").Text=mode==Mode.Missing?"Chọn Phasmophobia.exe trong thư mục game.":mode==Mode.Unknown?"Chỉ hỗ trợ bản Steam 27442193. Tệp được giữ nguyên.":patched?
-            (backed?(mode==Mode.Viet?"Chữ bị lỗi dấu? Chọn Sổ Tay Việt để bổ sung nét chữ.":"Chọn English trong game để hiển thị tiếng Việt."):"Thiếu bản sao lưu. Dùng chức năng xác minh tệp của Steam để khôi phục."):"Tệp gốc sẽ được sao lưu trước khi cài tiếng Việt.";
-        Label("Backup").Text=backed?"✓  Đã sao lưu":mode==Mode.Original?"Cần khoảng 1,8 GB trống":"";
+        Label("Status").Text=mode==Mode.Missing?Ui.Text("Chưa tìm thấy Phasmophobia","Phasmophobia not found"):mode==Mode.Unknown?Ui.Text("Tệp game không tương thích","Unsupported game file"):mode==Mode.Original?Ui.Text("Đang dùng bản gốc","Original game files"):mode==Mode.Hand?Ui.Text("Tiếng Việt · Sổ Tay Việt","Vietnamese · Sổ Tay Việt"):mode==Mode.Viet?Ui.Text("Tiếng Việt có dấu","Vietnamese with accents"):Ui.Text("Tiếng Việt không dấu","Vietnamese without accents");
+        Label("Hint").Text=mode==Mode.Missing?Ui.Text("Chọn Phasmophobia.exe trong thư mục game.","Select Phasmophobia.exe in the game folder."):mode==Mode.Unknown?Ui.Text("Chỉ hỗ trợ bản Steam 27442193. Tệp được giữ nguyên.","Only Steam build 27442193 is supported. No files changed."):patched?
+            (backed?(mode==Mode.Viet?Ui.Text("Chữ bị lỗi dấu? Chọn Sổ Tay Việt để bổ sung nét chữ.","Missing accents? Try the Sổ Tay Việt font."):Ui.Text("Chọn English trong game để hiển thị tiếng Việt.","Select English in the game to see Vietnamese.")):Ui.Text("Thiếu bản sao lưu. Dùng chức năng xác minh tệp của Steam để khôi phục.","Backup missing. Verify game files in Steam to restore the original.")):Ui.Text("Tệp gốc sẽ được sao lưu trước khi cài tiếng Việt.","The launcher will back up the original before installation.");
+        Label("Backup").Text=backed?Ui.Text("✓  Đã sao lưu","✓  Backed up"):mode==Mode.Original?Ui.Text("Cần khoảng 1,8 GB trống","Requires about 1.8 GB free"):"";
         Label("Backup").ToolTip=backed?Game.Backup(folder):null;
         Get<Ellipse>("Dot").Fill=new SolidColorBrush((Color)ColorConverter.ConvertFromString(patched&&backed?"#96E6C3":"#ECC186"));
         Controls();
@@ -61,8 +61,8 @@ partial class Launcher {
     async Task Run(Mode? change){
         if(busy)return;
         busy=true;Btn("Back").IsEnabled=!change.HasValue;Controls();
-        Label("Status").Text="Đang kiểm tra tệp game…";
-        Label("Hint").Text="Vui lòng giữ game đóng trong lúc xử lý.";
+        Label("Status").Text=Ui.Text("Đang kiểm tra tệp game…","Checking game files…");
+        Label("Hint").Text=Ui.Text("Vui lòng giữ game đóng trong lúc xử lý.","Keep the game closed until this finishes.");
         try{
             if(change.HasValue){
                 await Task.Run(()=>Game.Change(folder,change.Value,s=>w.Dispatcher.Invoke(new Action(()=>Label("Status").Text=s))));
@@ -103,10 +103,11 @@ partial class Launcher {
     }
     async Task ConfirmMode(Mode target){
         if(busy||target==mode)return;
-        string question=target==Mode.Hand?"Dùng Sổ Tay Việt cho chữ viết tay bị thiếu dấu trong bản dịch? Phông này chỉ được thêm vào tệp game, không cài vào Windows.":
-            target==Mode.Viet&&mode==Mode.Hand?"Gỡ Sổ Tay Việt và giữ bản dịch có dấu với phông cũ?":
-            "Cài tiếng Việt "+(target==Mode.Viet?"có dấu với phông cũ":"không dấu")+" vào mục English?";
-        if(MessageBox.Show(w,question+"\n\nKinetic Games có thể cấm chơi mạng nếu bạn sửa tệp game. Bản gốc được lưu tại\n\n"+Game.Backup(folder),"Cài tiếng Việt",MessageBoxButton.YesNo,MessageBoxImage.Warning,MessageBoxResult.No)==MessageBoxResult.Yes)
+        string question=target==Mode.Hand?Ui.Text("Dùng Sổ Tay Việt cho chữ viết tay bị thiếu dấu trong bản dịch? Phông này chỉ được thêm vào tệp game, không cài vào Windows.","Use Sổ Tay Việt to fill in missing Vietnamese accents? This installs the font only in the game file."):
+            target==Mode.Viet&&mode==Mode.Hand?Ui.Text("Gỡ Sổ Tay Việt và giữ bản dịch có dấu với phông cũ?","Remove Sổ Tay Việt and keep the accented translation with the original font?"):
+            target==Mode.Viet?Ui.Text("Cài tiếng Việt có dấu với phông cũ vào mục English?","Install Vietnamese with accents using the original font in the English slot?"):
+            Ui.Text("Cài tiếng Việt không dấu vào mục English?","Install Vietnamese without accents in the English slot?");
+        if(MessageBox.Show(w,question+Ui.Text("\n\nKinetic Games có thể cấm chơi mạng nếu bạn sửa tệp game. Bản gốc được lưu tại\n\n","\n\nKinetic Games may ban you from multiplayer for modifying game files. The original file is backed up here\n\n")+Game.Backup(folder),Ui.Text("Cài tiếng Việt","Install Vietnamese"),MessageBoxButton.YesNo,MessageBoxImage.Warning,MessageBoxResult.No)==MessageBoxResult.Yes)
             await Run(target);
     }
     bool settings;
@@ -122,6 +123,7 @@ partial class Launcher {
         using(var stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("ui"))w=(Window)XamlReader.Load(stream);
         double scale=Math.Min(1.0,Math.Min((SystemParameters.WorkArea.Width-16)/962.0,(SystemParameters.WorkArea.Height-16)/382.0));
         w.Width=Math.Ceiling(962*scale);w.Height=Math.Ceiling(382*scale);
+        LoadLanguage();
         SetupCamera();
         Btn("Settings").Click+=(o,e)=>ShowSettings(true);
         Btn("Back").Click+=(o,e)=>ShowSettings(false);
@@ -139,10 +141,10 @@ partial class Launcher {
 
         Btn("Refresh").Click+=async(o,e)=>{if(!Game.Exists(folder))folder=Game.Locate();await Run(null);};
         Btn("Browse").Click+=async(o,e)=>{
-            var dlg=new Microsoft.Win32.OpenFileDialog{Title="Chọn Phasmophobia.exe trong thư mục game",Filter="Phasmophobia|Phasmophobia.exe",FileName="Phasmophobia.exe",InitialDirectory=folder};
+            var dlg=new Microsoft.Win32.OpenFileDialog{Title=Ui.Text("Chọn Phasmophobia.exe trong thư mục game","Select Phasmophobia.exe in the game folder"),Filter="Phasmophobia|Phasmophobia.exe",FileName="Phasmophobia.exe",InitialDirectory=folder};
             if(dlg.ShowDialog(w)!=true)return;
             var dir=System.IO.Path.GetDirectoryName(dlg.FileName);
-            if(!Game.Exists(dir)){Error(new IOException("Không tìm thấy tệp Phasmophobia_Data\\resources.assets."));return;}
+            if(!Game.Exists(dir)){Error(new IOException(Ui.Text("Không tìm thấy tệp Phasmophobia_Data\\resources.assets.","Could not find Phasmophobia_Data\\resources.assets.")));return;}
             folder=dir;await Run(null);
         };
         Btn("Hand").Click+=async(o,e)=>await ConfirmMode(mode==Mode.Hand?Mode.Viet:Mode.Hand);
@@ -168,6 +170,7 @@ partial class Launcher {
             var x=new Launcher();
             x.Init();
 #if QA
+            if(Array.IndexOf(args,"vi")>=0)x.Btn("Language").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             if(args.Length<2)x.mode=Game.Check(x.folder);
             if(args.Length>1 && args[1]=="test"){
                 x.Display();
@@ -175,7 +178,12 @@ partial class Launcher {
                 bool initial=x.motion;
                 Action<string> click=id=>x.Btn(id).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
                 if(x.Get<Grid>("SettingsPage").Visibility!=Visibility.Collapsed)throw new Exception("Home");
+                if(x.Btn("Play").Content.ToString()!="Play on Steam")throw new Exception("English");
+                click("Language");
+                if(x.Btn("Play").Content.ToString()!="Chơi qua Steam")throw new Exception("Vietnamese");
                 click("Settings");
+                click("Language");
+                if(x.Btn("Browse").Content.ToString()!="Browse"||x.Btn("Apply").Content.ToString()!="Original font")throw new Exception("English settings");
                 if(!x.settings||x.Get<Grid>("SettingsPage").Visibility!=Visibility.Visible||
                     x.Get<Grid>("Cover").Visibility!=Visibility.Collapsed||x.Get<Image>("Rain").Source!=null)throw new Exception("Settings");
                 click("Back");
@@ -195,7 +203,7 @@ partial class Launcher {
                     if(active("Hand")!=(original||plain||vn||hand)||active("Apply")!=(original||plain)||active("Plain")!=(original||vn||hand)||
                        active("Restore")!=((vn||plain||hand)&&File.Exists(Game.Backup(x.folder))))throw new Exception("Mode "+state);
                     x.busy=true;x.Controls();
-                    foreach(string id in new[]{"Hand","Apply","Plain","Play","Restore","Browse","Refresh","Close"})
+                    foreach(string id in new[]{"Language","Hand","Apply","Plain","Play","Restore","Browse","Refresh","Close"})
                         if(active(id))throw new Exception("Busy "+id);
                     x.busy=false;
                 }

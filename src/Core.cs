@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.IO;
 using System.IO.Compression;
 using System.Security.Cryptography;
@@ -55,7 +55,7 @@ internal static class Game {
     internal static Mode Check(string p){return Exists(p)?FromHash(Hash(Asset(p))):Mode.Missing;}
     static void CheckClosed(){
         foreach(var proc in Process.GetProcessesByName("Phasmophobia")){
-            proc.Dispose(); throw new IOException("Hãy đóng Phasmophobia trước khi thay đổi ngôn ngữ.");
+            proc.Dispose(); throw new IOException(Ui.Text("Hãy đóng Phasmophobia trước khi thay đổi ngôn ngữ.","Close Phasmophobia before changing the translation."));
         }
     }
     static void Copy(Stream input,Stream output,byte[] buffer,long count){
@@ -93,35 +93,35 @@ internal static class Game {
     internal static void Change(string folder, Mode requested, Action<string> progress){
         if(requested!=Mode.Viet && requested!=Mode.Plain && requested!=Mode.Hand && requested!=Mode.Original)throw new ArgumentException();
         using(var gate=new System.Threading.Mutex(false,@"Local\PhasmoVN27442193")){
-            try{if(!gate.WaitOne(0))throw new IOException("Một launcher khác đang xử lý tệp.");}
+            try{if(!gate.WaitOne(0))throw new IOException(Ui.Text("Một launcher khác đang xử lý tệp.","Another launcher is processing the game file."));}
             catch(System.Threading.AbandonedMutexException){}
             try{ChangeLocked(folder,requested,progress);}finally{gate.ReleaseMutex();}
         }
     }
     static void ChangeLocked(string folder,Mode requested,Action<string> progress){
         CheckClosed();
-        progress("Đang đối chiếu tệp game…");
+        progress(Ui.Text("Đang đối chiếu tệp game…","Checking the game file…"));
         Mode now=Check(folder);
-        if(now==Mode.Missing||now==Mode.Unknown)throw new IOException("Tệp game không khớp bản Steam 27442193. Đã dừng để tránh ghi đè.");
+        if(now==Mode.Missing||now==Mode.Unknown)throw new IOException(Ui.Text("Tệp game không khớp bản Steam 27442193. Đã dừng để tránh ghi đè.","The file does not match Steam build 27442193. No changes made."));
         if(now==requested)return;
         string path=Asset(folder),backup=Backup(folder);
         string tmp=path+"."+Guid.NewGuid().ToString("N")+".tmp";
         try{
             if(!File.Exists(backup)){
-                if(now!=Mode.Original)throw new IOException("Thiếu bản sao lưu. Hãy dùng Steam để xác minh tệp game.");
-                progress("Đang tạo bản sao lưu…");
+                if(now!=Mode.Original)throw new IOException(Ui.Text("Thiếu bản sao lưu. Hãy dùng Steam để xác minh tệp game.","Backup missing. Verify game files in Steam."));
+                progress(Ui.Text("Đang tạo bản sao lưu…","Creating a backup…"));
                 Directory.CreateDirectory(Path.GetDirectoryName(backup));
                 Write(path,tmp,Mode.Original);
-                if(Hash(tmp)!=Original)throw new IOException("Bản sao lưu không khớp.");
+                if(Hash(tmp)!=Original)throw new IOException(Ui.Text("Bản sao lưu không khớp.","Backup verification failed."));
                 File.Move(tmp,backup);
             }
-            progress("Đang kiểm tra bản sao lưu…");
-            if(Hash(backup)!=Original)throw new IOException("Bản sao lưu không đúng. Hãy xác minh tệp game qua Steam.");
-            progress(requested==Mode.Original?"Đang khôi phục bản gốc…":requested==Mode.Hand?"Đang thêm phông Sổ Tay Việt…":"Đang tạo tệp ngôn ngữ…");
+            progress(Ui.Text("Đang kiểm tra bản sao lưu…","Checking the backup…"));
+            if(Hash(backup)!=Original)throw new IOException(Ui.Text("Bản sao lưu không đúng. Hãy xác minh tệp game qua Steam.","Invalid backup. Verify game files in Steam."));
+            progress(requested==Mode.Original?Ui.Text("Đang khôi phục bản gốc…","Restoring the original file…"):requested==Mode.Hand?Ui.Text("Đang thêm phông Sổ Tay Việt…","Adding the Sổ Tay Việt font…"):Ui.Text("Đang tạo tệp ngôn ngữ…","Building the translation…"));
             Write(backup,tmp,requested);
-            progress("Đang kiểm tra trước khi thay tệp…");
-            if(FromHash(Hash(tmp))!=requested)throw new IOException("Tệp mới không khớp. Game vẫn được giữ nguyên.");
-            if(Check(folder)!=now)throw new IOException("Tệp game vừa thay đổi. Hãy chờ Steam cập nhật xong.");
+            progress(Ui.Text("Đang kiểm tra trước khi thay tệp…","Checking the replacement file…"));
+            if(FromHash(Hash(tmp))!=requested)throw new IOException(Ui.Text("Tệp mới không khớp. Game vẫn được giữ nguyên.","The new file failed verification. No game files changed."));
+            if(Check(folder)!=now)throw new IOException(Ui.Text("Tệp game vừa thay đổi. Hãy chờ Steam cập nhật xong.","The game file changed. Wait for Steam to finish updating."));
             CheckClosed();
             try{
 #if QA
@@ -130,21 +130,21 @@ internal static class Game {
                 File.Replace(tmp,path,null);
             }catch(UnauthorizedAccessException){
                 // Some Steam libraries grant Write but not Delete. Keep the file's ACL.
-                progress("Đang ghi tệp, vui lòng không tắt máy…");
+                progress(Ui.Text("Đang ghi tệp, vui lòng không tắt máy…","Writing the file. Keep your computer on…"));
                 using(var dest=new FileStream(path,FileMode.Open,FileAccess.ReadWrite,FileShare.None,1048576)){
                     using(var sha=SHA256.Create())
-                        if(FromHash(Hex(sha.ComputeHash(dest)))!=now)throw new IOException("Tệp game đã thay đổi.");
+                        if(FromHash(Hex(sha.ComputeHash(dest)))!=now)throw new IOException(Ui.Text("Tệp game đã thay đổi.","The game file changed."));
                     CheckClosed();
                     try{Overwrite(dest,tmp,requested);}
                     catch(Exception){
-                        progress("Lỗi ghi tệp, đang trả lại bản gốc…");
+                        progress(Ui.Text("Lỗi ghi tệp, đang trả lại bản gốc…","Write failed. Restoring the original…"));
                         Overwrite(dest,backup,Mode.Original);
-                        throw new IOException("Ghi không thành công. Đã trả lại bản gốc.");
+                        throw new IOException(Ui.Text("Ghi không thành công. Đã trả lại bản gốc.","Write failed. The original file was restored."));
                     }
                 }
             }
-            progress("Đang xác minh kết quả…");
-            if(Check(folder)!=requested)throw new IOException("Xác minh thất bại. Hãy kiểm tra tệp bằng Steam.");
+            progress(Ui.Text("Đang xác minh kết quả…","Verifying the result…"));
+            if(Check(folder)!=requested)throw new IOException(Ui.Text("Xác minh thất bại. Hãy kiểm tra tệp bằng Steam.","Verification failed. Verify game files in Steam."));
         }finally{if(File.Exists(tmp))File.Delete(tmp);}
     }
     static void Overwrite(FileStream dest,string source,Mode expected){
@@ -156,7 +156,7 @@ internal static class Game {
         }
         dest.Position=0;
         using(var sha=SHA256.Create())
-            if(FromHash(Hex(sha.ComputeHash(dest)))!=expected)throw new IOException("Sai dữ liệu sau khi ghi.");
+            if(FromHash(Hex(sha.ComputeHash(dest)))!=expected)throw new IOException(Ui.Text("Sai dữ liệu sau khi ghi.","File contents do not match after writing."));
     }
 }
 }

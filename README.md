@@ -1,39 +1,55 @@
-# PhasmoVN 2.2
+# PhasmoVN
 
-Launcher Việt hóa không chính thức cho **Phasmophobia trên Windows x64, Steam build 27442193**. Bản dịch thay 2.489 mục văn bản ở ngôn ngữ English. Có thể dùng phông sẵn có, phông viết tay Sổ Tay Việt hoặc bản không dấu.
+An unofficial Vietnamese translation for **Phasmophobia** with a Windows launcher in English and Vietnamese. It translates 2,489 text entries and offers an optional handwritten font for Vietnamese accents.
 
-![Trang chính của launcher](docs/launcher.png)
+**[Download PhasmoVN 2.3 for Windows x64](https://github.com/DaoHao-dev/PhasmoVN/releases/download/v2.3.0/PhasmoVN-2.3.zip)** · [Release notes](https://github.com/DaoHao-dev/PhasmoVN/releases/tag/v2.3.0) · [English guide](GUIDE.txt) · [Hướng dẫn tiếng Việt](HUONG-DAN.txt)
 
-> **Chỉ dùng khi chơi đơn.** Bản dịch sửa tệp game và có thể khiến bạn bị cấm chơi mạng. Khôi phục bản gốc trước khi chơi mạng. Xem [quy tắc của Kinetic Games](https://www.kineticgames.co.uk/code-of-conduct).
+![PhasmoVN home screen with Play on Steam, Settings and the language switch](docs/launcher.png)
 
-## Cách dùng
+> [!WARNING]
+> **Single-player only.** Modifying game files can result in a multiplayer ban. Restore the original game file before playing online. Read the [Kinetic Games Code of Conduct](https://www.kineticgames.co.uk/code-of-conduct).
 
-1. Giải nén `PhasmoVN-2.2.zip`, đóng game và chạy `PhasmoVN-2.2.exe`.
-2. Bấm **Cài đặt** để kiểm tra thư mục game. Nếu cần, chọn tệp `Phasmophobia.exe`.
-3. Chọn **Sổ Tay Việt** để dùng chữ có dấu. Launcher sao lưu bản gốc và kiểm tra SHA-256 trước khi thay tệp.
-4. Bấm **Esc** hoặc mũi tên quay lại rồi chọn **Chơi qua Steam**. Trong game, đặt ngôn ngữ văn bản thành **English**.
-5. Để gỡ, đóng game rồi chọn **Cài đặt → Khôi phục bản gốc**.
+## Get started
 
-![Trang cài đặt](docs/settings.png)
+You need **Steam build 27442193**, Windows x64 and about **1.8 GB** of free space on the game drive. The launcher checks the game file before making changes. Other builds are unsupported.
 
-Launcher tự đọc logo và ảnh bìa từ thư viện Steam khi có. Ảnh trên minh họa giao diện khi Steam chưa lưu logo. Kho chỉ chứa mã nguồn, bản vá, phông và tài nguyên của launcher. Người dùng cần có game gốc.
+1. Close Phasmophobia, extract the release ZIP and run `PhasmoVN-2.3.exe`.
+2. Open **Settings**. If the game is missing, click **Browse** and select `Phasmophobia.exe`.
+3. Choose a translation mode. The launcher backs up the original file and verifies it using SHA-256.
+4. Press **Esc**, click **Play on Steam** and set the in-game text language to **English**. This is the language slot the Vietnamese translation uses.
 
-Bản sao lưu nằm trong `PhasmoVN_Backup\27442193\resources.assets.bak` dưới thư mục game. Khi Steam cập nhật game, hãy xác minh tệp qua Steam. Tránh chép bản sao cũ vào bản mới. Xem [hướng dẫn đầy đủ](HUONG-DAN.txt).
+The launcher starts in English. Click **Tiếng Việt** in the upper right to switch the launcher to Vietnamese, or **English** to switch back. This preference is saved locally and leaves the game files unchanged.
 
-## Biên dịch
+![Translation modes, backup status and restore controls in Settings](docs/settings.png)
 
-Chạy PowerShell tại thư mục gốc trên Windows x64 có .NET Framework 4.8 và WPF.
+| Mode | When to use it |
+| --- | --- |
+| **Sổ Tay Việt** | Fill in missing Vietnamese accents in the game's handwritten text. |
+| **Original font** | Keep Vietnamese accents and use the game's existing fonts. |
+| **No accents** | Remove diacritics if some characters still do not display correctly. |
+
+The launcher uses your Steam library artwork when available. The screenshots show the built-in background. The game, Steam artwork and original game files are not included.
+
+## Restore the game
+
+Close Phasmophobia and select **Settings → Restore original**. Keep the backup at `PhasmoVN_Backup\27442193\resources.assets.bak` in your game folder while using the patch.
+
+If Steam updates the game or the file check fails, use **Steam → Properties → Installed Files → Verify integrity of game files**. Never copy a backup from an older build into a newer one.
+
+## Build from source
+
+Run these commands in PowerShell at the repository root on Windows x64 with .NET Framework 4.8 and WPF.
 
 ```powershell
 .\src\compile.ps1
 .\work\qa.exe preview test
 ```
 
-Kết quả là `PhasmoVN-2.2.exe`. Ba bản vá trong `patches/` cho phép biên dịch khi chưa cài game hay Python. Bài kiểm tra giao diện chạy cục bộ, không ghi vào game.
+The compiler produces `PhasmoVN-2.3.exe`. The three bundled patches in `patches/` let you compile without Python or a local copy of the game. The interface test checks both languages, page navigation, camera controls and translation states.
 
-### Cập nhật bản dịch
+### Rebuild the translation patches
 
-Sửa các tệp `src/vi*.txt`, `src/ghosts.txt` và `src/odd.txt`. Dùng Python 3.11 trở lên với bản gốc đúng phiên bản. Thay đường dẫn ví dụ bằng đường dẫn thật trên máy.
+Edit `src/vi*.txt`, `src/ghosts.txt` and `src/odd.txt`. Use Python 3.11 or newer and an unmodified file from the supported Steam build. Replace the example path with your own.
 
 ```powershell
 python -B src/build.py "D:\SteamLibrary\steamapps\common\Phasmophobia\PhasmoVN_Backup\27442193\resources.assets.bak"
@@ -41,8 +57,8 @@ python -B src/build.py "D:\SteamLibrary\steamapps\common\Phasmophobia\PhasmoVN_B
 .\work\qa.exe roundtrip
 ```
 
-Trình biên dịch ưu tiên bản vá mới trong `work/` nếu có `work/vn.gz`. Lệnh `roundtrip` cần game đã đóng và bản gốc hoặc bản sao lưu hợp lệ. Lệnh thử ba chế độ và khôi phục trên bản sao tạm. Chỉ cập nhật ba tệp `.gz` trong `patches/` sau khi kiểm tra thành công. Không đưa thư mục `work/` hay tệp game vào Git.
+When `work/vn.gz` exists, the build uses all three patches in `work/`. The round-trip test needs the game closed and a valid original file or backup. It applies all modes to a temporary copy, verifies restoration and checks that an unsupported file stays untouched. Update the three files in `patches/` only after the test passes. Keep game files and the temporary `work/` folder out of Git.
 
-### Phông chữ
+## Credits
 
-Sổ Tay Việt được phát triển từ [Caveat](https://github.com/google/fonts/tree/main/ofl/caveat) theo [SIL Open Font License 1.1](src/OFL-Caveat.txt). Phông được đóng gói cùng bản vá tùy chọn. Không cần cài phông vào Windows.
+Sổ Tay Việt is derived from [Caveat](https://github.com/google/fonts/tree/main/ofl/caveat) by The Caveat Project Authors and distributed under the [SIL Open Font License 1.1](src/OFL-Caveat.txt). It is bundled with the optional font patch and does not require a system-wide installation.

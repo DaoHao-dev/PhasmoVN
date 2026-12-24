@@ -29,7 +29,7 @@ partial class Launcher {
     }
     void Weather(){
         Btn("Effects").Foreground=motion?Brushes.Aquamarine:Brushes.LightGray;
-        Btn("Effects").ToolTip=motion?"Tắt chuyển động":"Bật chuyển động";
+        Btn("Effects").ToolTip=motion?Ui.Text("Tắt chuyển động","Disable motion"):Ui.Text("Bật chuyển động","Enable motion");
         Get<System.Windows.Shapes.Path>("Slash").Visibility=motion?Visibility.Collapsed:Visibility.Visible;
         weather.Stop();
         Get<Image>("Rain").Source=null;
@@ -49,7 +49,7 @@ partial class Launcher {
             AlignmentX=current==images.Count-1?AlignmentX.Right:AlignmentX.Center
         };
         Label("CameraNumber").Text="CAM 0"+(current+1);
-        Label("CameraNumber").ToolTip=scenes[current];
+        Label("CameraNumber").ToolTip=SceneTitle();
         for(int i=0;i<3;i++){
             var mark=Get<System.Windows.Shapes.Rectangle>("Mark"+i);
             mark.Visibility=i<images.Count?Visibility.Visible:Visibility.Collapsed;
