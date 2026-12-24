@@ -1,0 +1,163 @@
+﻿<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Phasmophobia • Việt hóa" Background="#090F12" Foreground="#EFF7F6" FontFamily="Segoe UI" Width="962" Height="382" WindowStartupLocation="CenterScreen" WindowStyle="None" ResizeMode="NoResize" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#172328"/><Setter Property="Foreground" Value="#D9E7E8"/><Setter Property="BorderBrush" Value="#34464A"/><Setter Property="FontSize" Value="14"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Cursor" Value="Hand"/><Setter Property="Padding" Value="14,0"/><Setter Property="Height" Value="41"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Grid x:Name="Plate">
+     <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1" CornerRadius="5"/>
+     <Border x:Name="Over" Background="#187FFFD9" Opacity="0" BorderThickness="1" BorderBrush="#89DDCA" CornerRadius="5"/>
+     <Border Padding="{TemplateBinding Padding}"><ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/></Border>
+    </Grid>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Over" Property="Opacity" Value="1"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Over" Property="Opacity" Value="1"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="Plate" Property="Opacity" Value=".68"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Plate" Property="Opacity" Value=".44"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Square" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Background" Value="#B0091216"/><Setter Property="BorderBrush" Value="#47678280"/><Setter Property="Foreground" Value="#E0EBE9"/><Setter Property="Padding" Value="0"/><Setter Property="Width" Value="34"/><Setter Property="Height" Value="32"/>
+  </Style>
+  <Style x:Key="Mono" TargetType="TextBlock">
+   <Setter Property="FontFamily" Value="Consolas"/><Setter Property="FontSize" Value="13"/><Setter Property="Foreground" Value="#C0D4D3"/><Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style x:Key="Launch" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+   <Setter Property="Width" Value="252"/><Setter Property="Height" Value="56"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Grid x:Name="LaunchPad" Background="Transparent">
+     <Path x:Name="Key" Fill="#90F1D0" Data="M0,0 H252 V43 L239,56 H0 Z"><Path.Effect><DropShadowEffect BlurRadius="26" ShadowDepth="1" Color="#63FFC4" Opacity=".24"/></Path.Effect></Path>
+     <Path Fill="#21043329" Data="M221,0 H227 L197,56 H191Z M232,0 H238 L208,56 H202Z M243,0 H249 L219,56 H213Z"/>
+     <Path Data="M0,0 L0,18 15,9 Z" Fill="#0A2924" Margin="25,0,0,0" VerticalAlignment="Center" HorizontalAlignment="Left"/>
+     <TextBlock Text="Chơi qua Steam" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="56,-2,0,0" FontSize="19" FontWeight="Bold" Foreground="#071D19"/>
+    </Grid>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Key" Property="Fill" Value="#C7FFE8"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Key" Property="Fill" Value="#C7FFE8"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="LaunchPad" Property="Opacity" Value=".76"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="LaunchPad" Property="Opacity" Value=".45"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <Border BorderBrush="#354448" BorderThickness="1">
+ <Viewbox Stretch="Uniform">
+ <Grid Width="960" Height="380" Background="#0D1518">
+  <Grid x:Name="Cover" Background="#060C10" ClipToBounds="True">
+   <Rectangle x:Name="Art" RenderOptions.BitmapScalingMode="HighQuality"/>
+   <Rectangle IsHitTestVisible="False"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Color="#B8030A0C" Offset="0"/><GradientStop Color="#68030A0C" Offset=".35"/><GradientStop Color="#000B1014" Offset=".65"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+   <Image x:Name="Rain" IsHitTestVisible="False" Stretch="Fill"/>
+   <Rectangle IsHitTestVisible="False" Opacity=".065">
+    <Rectangle.Fill><DrawingBrush Viewport="0,0,4,4" ViewportUnits="Absolute" TileMode="Tile"><DrawingBrush.Drawing><DrawingGroup><GeometryDrawing Brush="Transparent" Geometry="M0,0 H4 V4 H0Z"/><GeometryDrawing Brush="Black" Geometry="M0,0 H4 V1 H0Z"/></DrawingGroup></DrawingBrush.Drawing></DrawingBrush></Rectangle.Fill>
+   </Rectangle>
+   <Rectangle><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#40060D10" Offset="0"/><GradientStop Color="#000B1014" Offset=".2"/><GradientStop Color="#000B1014" Offset=".66"/><GradientStop Color="#E3081013" Offset="1"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+   <Path Stroke="#97B5CDCA" StrokeThickness="1.5" Data="M16,34 V16 H34 M926,16 H944 V34 M16,346 V364 H34 M926,364 H944 V346" SnapsToDevicePixels="True"/>
+   <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="44,29,0,0">
+    <Ellipse Fill="#FF756D" Width="8" Height="8" Margin="0,0,9,0"><Ellipse.Effect><DropShadowEffect BlurRadius="8" Color="#FF4438" ShadowDepth="0" Opacity=".75"/></Ellipse.Effect></Ellipse>
+    <TextBlock x:Name="CameraNumber" Text="CAM 01" Style="{StaticResource Mono}" FontWeight="Bold" FontSize="14" Foreground="#E7F6F5"/>
+    <Rectangle Width="1" Height="13" Fill="#5D787B" Margin="14,0"/>
+    <TextBlock x:Name="Clock" Style="{StaticResource Mono}" FontSize="14"/>
+   </StackPanel>
+   <TextBlock x:Name="FallbackTitle" Text="PHASMOPHOBIA" FontFamily="Impact" FontSize="62" Margin="43,98,0,0" VerticalAlignment="Top" Foreground="#F0F4EF"/>
+   <Image x:Name="GameLogo" Visibility="Collapsed" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Top" Width="474" Height="267" Margin="-10,6,0,0" RenderOptions.BitmapScalingMode="HighQuality" IsHitTestVisible="False"/>
+   <Button x:Name="Play" Content="Chơi qua Steam" Style="{StaticResource Launch}" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="46,236,0,0"/>
+   <Button x:Name="Settings" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="312,236,0,0" Height="56" Width="138" Background="#DE0A171B" BorderBrush="#759F97" AutomationProperties.Name="Cài đặt" ToolTip="Cài đặt Việt hóa và thư mục game">
+    <StackPanel Orientation="Horizontal">
+     <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE713;" Foreground="#99F1D1" VerticalAlignment="Center" FontSize="19" Margin="0,1,11,0"/>
+     <TextBlock Text="Cài đặt" VerticalAlignment="Center" FontSize="17"/>
+    </StackPanel>
+   </Button>
+   <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="46,0,0,32">
+    <Path Fill="#8BDCC3" Data="M0,12 V9 H3 V12 Z M5,12 V6 H8 V12 Z M10,12 V3 H13 V12 Z M15,12 V0 H18 V12 Z" VerticalAlignment="Center" Margin="0,0,11,0"/>
+    <TextBlock Text="PHASMO VN" FontWeight="Bold" Style="{StaticResource Mono}" Foreground="#D3EBE3"/>
+    <TextBlock Text="  /  " Style="{StaticResource Mono}" Foreground="#5C7D7E"/>
+    <TextBlock Text="STEAM  27442193" Style="{StaticResource Mono}"/>
+   </StackPanel>
+   <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,40,24">
+    <Button x:Name="Prev" Style="{StaticResource Square}" ToolTip="Ảnh trước (←)" AutomationProperties.Name="Ảnh trước"><Path Stroke="#E2F6F3" StrokeThickness="1.6" Data="M6,0 L0,6 6,12"/></Button>
+    <StackPanel Orientation="Horizontal" Margin="13,0">
+     <Rectangle x:Name="Mark0" Width="22" Height="3" Margin="2,0" Fill="#9EFFDA"/>
+     <Rectangle x:Name="Mark1" Width="22" Height="3" Margin="2,0" Fill="#627976"/>
+     <Rectangle x:Name="Mark2" Width="22" Height="3" Margin="2,0" Fill="#627976"/>
+    </StackPanel>
+    <Button x:Name="Next" Style="{StaticResource Square}" ToolTip="Ảnh tiếp theo (→)" AutomationProperties.Name="Ảnh tiếp theo"><Path Stroke="#E2F6F3" StrokeThickness="1.6" Data="M0,0 L6,6 0,12"/></Button>
+   </StackPanel>
+  </Grid>
+  <Grid x:Name="SettingsPage" Visibility="Collapsed" Background="#0D1518">
+  <Grid.RowDefinitions><RowDefinition Height="116"/><RowDefinition Height="114"/><RowDefinition Height="92"/><RowDefinition Height="58"/></Grid.RowDefinitions>
+   <Grid x:Name="SettingsHeader" ClipToBounds="True" Background="#091114">
+    <Rectangle x:Name="Banner" Opacity=".68"/>
+    <Rectangle><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+     <GradientStop Color="#091114" Offset="0"/><GradientStop Color="#ED091114" Offset=".35"/><GradientStop Color="#28091114" Offset=".78"/><GradientStop Color="#C5091114" Offset="1"/>
+    </LinearGradientBrush></Rectangle.Fill></Rectangle>
+    <Button x:Name="Back" HorizontalAlignment="Left" Margin="40,0,0,0" Width="49" Height="49" Padding="0" Background="#112321" BorderBrush="#34584F" ToolTip="Quay lại (Esc)" AutomationProperties.Name="Quay lại">
+     <Path Stroke="#94F0D0" StrokeThickness="1.8" StrokeLineJoin="Round" Data="M20,9 H1 M10,0 L1,9 10,18"/>
+    </Button>
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Left" Margin="105,0,0,0">
+     <TextBlock Text="PHASMO VN  /  2.2" Style="{StaticResource Mono}" Foreground="#8CE1C4" FontWeight="Bold"/>
+     <TextBlock Text="Cài đặt" FontSize="28" FontWeight="SemiBold"/>
+    </StackPanel>
+   </Grid>
+  <Border Grid.Row="1" BorderBrush="#2C3E42" BorderThickness="0,1,0,0">
+   <Grid Margin="40,0">
+    <Grid.ColumnDefinitions><ColumnDefinition Width="65"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <Grid Width="49" Height="49" HorizontalAlignment="Left">
+     <Border BorderBrush="#295149" BorderThickness="1" Background="#122927" CornerRadius="7"/>
+     <Path Stroke="#83E9C5" StrokeThickness="1.8" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" VerticalAlignment="Center" HorizontalAlignment="Center" Data="M0,12 H5 L8,5 12,22 16,1 20,16 23,12 H28"/>
+     <Ellipse x:Name="Dot" HorizontalAlignment="Right" VerticalAlignment="Bottom" Fill="#F5BD7A" Stroke="#0D1518" StrokeThickness="2" Width="13" Height="13" Margin="0,0,-3,-3"/>
+    </Grid>
+    <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,8,0">
+     <TextBlock x:Name="Status" Text="Đang kiểm tra tệp game…" FontSize="21" FontWeight="SemiBold"/>
+     <TextBlock x:Name="Hint" Margin="0,5,0,0" Text="Đang tìm thư mục Steam." Foreground="#ACC0C4" FontSize="14" TextWrapping="Wrap" LineHeight="19"/>
+    </StackPanel>
+    <StackPanel Grid.Column="2" VerticalAlignment="Center" Orientation="Horizontal">
+     <Button x:Name="Hand" Content="Sổ Tay Việt" Margin="0,0,9,0" Padding="12,0" Background="#90F1D0" Foreground="#082921" BorderBrush="#90F1D0" ToolTipService.InitialShowDelay="350"/>
+     <Button x:Name="Apply" Content="Cài bản có dấu" Margin="0,0,9,0" Background="#90F1D0" Foreground="#082921" BorderBrush="#90F1D0"/>
+     <Button x:Name="Plain" Content="Dùng bản không dấu" ToolTip="Chọn bản không dấu nếu phông chữ trong game bị lỗi."/>
+     <Button x:Name="Restore" Background="#0E181C" Margin="9,0,0,0" ToolTip="Khôi phục tệp game gốc">
+      <StackPanel Orientation="Horizontal"><Path Stroke="#BDCED1" StrokeThickness="1.5" StrokeLineJoin="Round" Data="M1,0 V6 H7 M1,6 A7,7 0 1 1 2,12" VerticalAlignment="Center" Margin="0,0,9,0"/><TextBlock Text="Khôi phục bản gốc"/></StackPanel>
+     </Button>
+    </StackPanel>
+   </Grid>
+  </Border>
+  <Border Grid.Row="2" BorderBrush="#243439" BorderThickness="0,1,0,0" Margin="40,0">
+   <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition Width="65"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <Border Width="49" Height="49" HorizontalAlignment="Left" BorderThickness="1" BorderBrush="#304046" Background="#151F24" CornerRadius="7">
+     <Path Stroke="#ADC0C3" StrokeThickness="1.7" StrokeLineJoin="Round" VerticalAlignment="Center" HorizontalAlignment="Center" Data="M0,2 Q0,0 2,0 H9 L12,4 H22 Q24,4 24,6 V18 Q24,20 22,20 H2 Q0,20 0,18Z M0,8 H24"/>
+    </Border>
+    <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,15,0">
+     <StackPanel Orientation="Horizontal">
+      <TextBlock Text="Thư mục game" FontSize="15" FontWeight="SemiBold" Foreground="#E1ECEE"/>
+      <TextBlock x:Name="Backup" Margin="15,1,0,0" VerticalAlignment="Center" FontSize="13" Foreground="#89D9BF"/>
+     </StackPanel>
+     <TextBlock x:Name="Folder" Margin="0,6,0,0" TextTrimming="CharacterEllipsis" Style="{StaticResource Mono}" Foreground="#A0B4B8"/>
+    </StackPanel>
+    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+     <Button x:Name="Browse" Content="Chọn thư mục" Background="Transparent"/>
+     <Button x:Name="Refresh" Background="Transparent" Margin="9,0,0,0" Width="41" Padding="0" Content="&#xE72C;" FontFamily="Segoe MDL2 Assets" ToolTip="Kiểm tra lại" AutomationProperties.Name="Kiểm tra lại"/>
+    </StackPanel>
+   </Grid>
+  </Border>
+  <Border Grid.Row="3" Background="#0B1114" BorderBrush="#243439" BorderThickness="0,1,0,0">
+   <Grid Margin="40,0">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+     <Path Stroke="#ECC18B" StrokeThickness="1.4" StrokeLineJoin="Round" Data="M0,15 L8,1 16,15Z M8,6 V10 M8,11.5 V13" VerticalAlignment="Center" Margin="0,0,12,0"/>
+     <TextBlock Foreground="#DABF9C" FontSize="13" Text="Sửa tệp game có thể khiến bạn bị cấm chơi mạng. Hãy khôi phục bản gốc trước khi chơi mạng."/>
+    </StackPanel>
+    <TextBlock HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="13"><Hyperlink x:Name="Policy" Foreground="#B6CBCE" TextDecorations="None">Quy tắc Kinetic  ↗</Hyperlink></TextBlock>
+   </Grid>
+  </Border>
+  </Grid>
+   <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,23,32,0">
+    <Button x:Name="Effects" Style="{StaticResource Square}" ToolTip="Tắt hiệu ứng" Margin="0,0,12,0" AutomationProperties.Name="Bật hoặc tắt hiệu ứng">
+     <Grid><Path Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.6" StrokeLineJoin="Round" Data="M0,8 H4 L7,3 10,14 13,0 16,8 H20" VerticalAlignment="Center"/><Path x:Name="Slash" Stroke="#CDDDE0" StrokeThickness="1.7" Data="M1,0 L19,16" Visibility="Collapsed"/></Grid>
+    </Button>
+    <Button x:Name="Min" Style="{StaticResource Square}" ToolTip="Thu nhỏ" AutomationProperties.Name="Thu nhỏ"><Path Data="M0,1 H12" Stroke="#E5F0EE" StrokeThickness="1.5"/></Button>
+    <Button x:Name="Close" Style="{StaticResource Square}" Margin="5,0,0,0" ToolTip="Đóng" AutomationProperties.Name="Đóng"><Path Data="M0,0 L11,11 M0,11 L11,0" Stroke="#E5F0EE" StrokeThickness="1.5"/></Button>
+   </StackPanel>
+ </Grid>
+ </Viewbox>
+ </Border>
+</Window>

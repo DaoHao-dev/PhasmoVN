@@ -1,0 +1,16 @@
+/work/
+*.exe
+*.pdb
+*.zip
+*.bundle
+*.bak
+*.assets*
+*.tmp
+*.log
+*.pyc
+__pycache__/
+PhasmoVN_Backup/
+.env*
+.vs/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,30 @@
+1117 Banshee dùng tiếng hát để quyến rũ nạn nhân. Nó thường chọn riêng một con mồi trước khi ra đòn chí mạng.|Làm suy yếu mục tiêu trước khi tấn công.|Đôi khi có thể nghe tiếng nó thét qua micrô parabol.
+1118 Demon hung hãn hơn mọi loại ma chúng tôi từng gặp. Nó tấn công vô cớ và dường như say mê cảm giác đi săn.|Bắt đầu săn thường xuyên hơn các loại ma khác.|Sợ thánh giá và bớt hung hãn khi ở gần thánh giá.
+1119 Khi đi qua lưới D.O.T.S., Goryo thường chỉ hiện hình trên máy quay.|Thường chỉ lộ diện qua máy quay khi không có ai ở gần.|Hiếm khi đi xa nơi nó chết.
+1120 Hantu là loại ma hiếm gặp ở xứ lạnh. Cái lạnh dường như khiến nó hung hãn và mạnh hơn.|Nhiệt độ càng thấp, nó di chuyển càng nhanh.|Di chuyển chậm hơn ở nơi ấm áp.
+1121 Jinn bảo vệ lãnh thổ và tấn công khi bị đe dọa. Nó có thể di chuyển cực nhanh.|Tăng tốc khi nạn nhân ở xa.|Ngắt nguồn điện của địa điểm sẽ vô hiệu hóa năng lực của nó.
+1122 Mare là nguồn cơn của những cơn ác mộng và mạnh nhất trong bóng tối.|Dễ tấn công hơn trong bóng tối.|Bật đèn quanh nó để giảm nguy cơ bị tấn công.
+1123 Myling thường gây ra nhiều tiếng động nhưng lại im lặng khi đi săn.|Ít gây tiếng động hơn trong cuộc săn.|Thường xuyên phát ra âm thanh siêu nhiên.
+1124 Oni thích hù dọa con mồi trước khi tấn công và thường hiện nguyên hình.|Hoạt động mạnh khi có người gần đó và khiến họ mất tỉnh táo nhanh hơn khi hiện hình.|Ít biến mất hơn khi đuổi theo con mồi.
+1125 Phantom có thể nhập vào người sống. Nó thường được triệu hồi qua bảng cầu cơ và gieo rắc nỗi sợ.|Nhìn vào Phantom làm bạn mất tỉnh táo nhanh hơn đáng kể.|Chụp ảnh sẽ khiến nó tạm biến mất.
+1126 Poltergeist nổi tiếng với khả năng điều khiển đồ vật xung quanh để gieo rắc sợ hãi.|Có thể ném mạnh nhiều vật cùng lúc.|Bất lực khi không có gì để ném.
+1127 Revenant là một hồn ma hung bạo, tấn công bất kỳ ai. Tốc độ của nó thay đổi đột ngột khi đi săn.|Tăng tốc đáng kể khi truy đuổi con mồi.|Di chuyển rất chậm khi bạn ẩn nấp.
+1128 Shade cực kỳ nhút nhát. Sự hiện diện của con người khiến nó ít hoạt động.|Khó phát hiện hơn các loại ma khác.|Không bắt đầu săn khi có người ở gần.
+1129 Spirit rất phổ biến. Chúng mạnh nhưng thụ động, chỉ tấn công khi cần. Chúng quyết liệt bảo vệ nơi mình chết và giết những kẻ nán lại quá lâu.||Đốt hương trừ tà gần Spirit có thể tạm thời ngăn nó săn.
+1130 Wraith thuộc hàng ma nguy hiểm nhất. Nó có thể bay và được cho là có khả năng đi xuyên tường.|Hầu như không chạm đất nên không thể lần theo dấu chân.|Sợ muối và chủ động tránh muối.
+1131 Yokai bị thu hút bởi tiếng người và thường xuất hiện trong nhà ở.|Nói chuyện gần nó khiến nó nổi giận và dễ tấn công hơn.|Khi săn, nó chỉ nghe được giọng nói ở gần.
+1132 Yurei là linh hồn trở lại trần gian vì thù hận hoặc để báo thù.|Tác động rất mạnh đến độ tỉnh táo.|Xông hương nơi nó chết sẽ tạm giữ chân nó, hạn chế việc đi lang thang.
+1133 Onryo thường được gọi là linh hồn báo oán. Nó cướp linh hồn người hấp hối và tìm mọi cách trốn tránh lửa.|Dập tắt ngọn lửa có thể khiến nó tấn công.|Ít có khả năng săn hơn khi cảm thấy bị đe dọa.
+1134 The Twins thường bắt chước hành động của nhau, thay phiên làm con mồi bối rối.|Cả hai đều có thể nổi giận và bắt đầu tấn công.|Thường tác động lên môi trường cùng lúc.
+1135 Raiju hấp thụ dòng điện. Bình thường nó khá điềm tĩnh nhưng có thể nổi giận khi bị kích thích quá mức.|Hút năng lượng từ thiết bị điện gần đó để tăng tốc.|Liên tục gây nhiễu thiết bị điện tử khi tấn công nên dễ bị theo dõi.
+1136 Obake là kẻ biến hình đáng sợ, đôi khi mang dáng người để thu hút con mồi.|Hiếm khi để lại dấu vết lúc tương tác.|Đôi khi biến hình và để lại bằng chứng đặc trưng.
+1137 The Mimic bí ẩn và khó nắm bắt. Nó bắt chước đặc tính và hành vi của những thực thể khác, kể cả các loại ma khác.|Chưa rõ giới hạn năng lực của nó. Hãy cẩn thận.|Nhiều báo cáo ghi nhận đốm sáng ma ở gần nó.
+1138 Moroi trỗi dậy từ cõi chết để hút sức sống của con người. Nó nguyền rủa nạn nhân và chỉ thuốc mới có thể hóa giải.|Nạn nhân càng yếu, nó càng mạnh.|Khứu giác quá nhạy khiến tác dụng của hương kéo dài hơn.
+1139 Deogen thường ẩn trong sương mù, rình rập và bào mòn sức lực con mồi.|Luôn cảm nhận được người sống. Bạn có thể chạy nhưng không thể trốn.|Hiện hình tốn nhiều năng lượng nên nó di chuyển rất chậm khi đến sát nạn nhân.
+1140 Thaye già đi nhanh chóng khi ở gần người sống.|Khi bạn vừa bước vào, nó hoạt động mạnh, nhanh nhẹn và có tính phòng vệ cao.|Càng lâu nó càng yếu, chậm và bớt hung hãn.
+1845 Obambo là hồn ma chưa được an táng tử tế. Nó thất thường và cảnh giác, liên tục chuyển giữa bình thản và hung hãn.|Khi hung hãn, nó bắt đầu săn sớm hơn.|Khi bình thản, nó chậm bắt đầu săn và dễ theo dõi hơn.
+1847 Gallu là một dạng quỷ nhắc ta rằng cái chết không chừa một ai. Dùng thiết bị bảo vệ sẽ chọc giận nó.|Khi nổi giận, nó làm giảm hiệu quả của thiết bị bảo vệ.|Cơn giận khiến nó kiệt sức, khi ấy thiết bị bảo vệ hiệu quả hơn.
+1849 Dayan sinh ra từ linh hồn một người từng bị đối xử tàn nhẫn. Cô luôn cảnh giác với ai dám “nhảy múa” quá gần.|Mạnh lên để tự vệ khi có người di chuyển gần mình.|Yếu đi khi người ở gần đứng yên.
+2240 Người ta đồn Aswang ăn máu và xác chết. Dù hoang dã, nó vẫn có thể trà trộn vào thành thị.|Tăng tốc truy đuổi khi nhìn thấy mục tiêu.|Thích đuổi theo hơn là lùng sục.
+2242 Tên Kormos nghĩa là “kẻ không nhìn thấy”. Nó săn mồi nhờ thính giác nhạy bén.|Thính giác cực kỳ nhạy.|Gần như mù.
+2257 Khi còn sống, Deildegast từng xâm phạm tài sản người khác. Khi chết, nó bị ám ảnh bởi mọi thứ đặt sai chỗ.|Chiếm lợi thế khi cuộc điều tra mới bắt đầu.|Cả người sống lẫn người chết đều có thể khiến nó chậm lại.

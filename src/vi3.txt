@@ -1,0 +1,110 @@
+1076 Thưởng điều tra\n Xác định đúng loại ma để nhận gấp đôi tiền thưởng mục tiêu phụ và thêm một khoản tiền.\n \n Thưởng điều tra hoàn hảo\n Xác định đúng loại ma, hoàn thành mọi mục tiêu phụ, thu thập xương và lấp đầy nhật ký bằng tư liệu độc nhất để nhận thưởng lớn hơn!\n \n Hệ số thưởng\n Tổng tiền thưởng được nhân với hệ số độ khó. Càng khó, hệ số càng cao!
+1365 Mất điện!\n \n Chuẩn bị nến đi, đèn tắt hết rồi!|Quỷ tốc độ\n \n Không khí có gì lạ lắm, ai cũng phát cuồng!|Chỉ dành cho thám tử\n \n Trổ tài suy luận đi, con ma này không để lộ gì đâu!|Trốn tìm – Người tìm\n \n Một con ma rất im lặng đang trốn đâu đó. Bạn có thể tìm ra nó không?|Trốn tìm – Trốn đi!\n \n Ma muốn chơi trò chơi. Mau trốn đi!
+1370 Lạnh cóng\n \n Trời lạnh đến mức ai cũng chậm lại, kể cả ma!|Làm theo lệnh ta\n \n Bạn phải ép ma để lại bằng chứng. May mà chúng tôi tìm được vài món đồ hỗ trợ.|Rùa và thỏ – Thỏ\n \n Dốc hết sức đi, hôm nay con ma này yếu lắm.|Rùa và thỏ – Rùa\n \n Bạn vẫn còn mệt từ tuần trước. Tệ hơn nữa, ma đã hồi sức!|Chạy mau!\n \n Không chỗ trốn, hết tỉnh táo. Chạy đi!
+1375 Giữ tỉnh táo\n \n Không đèn, không thuốc. Hãy cẩn thận khi tìm ma ở độ khó Ác mộng.|Chạy đua với thời gian\n \n Bấm giờ xem bạn mất bao lâu để xác định loại ma!|Kẻ mạnh sống sót\n \n Không thuốc, không tỉnh táo, không bằng chứng. Ca này khó đây!|Thời nguyên thủy\n \n Mọi thiết bị điện tử đều bị chập. Bạn phải xoay xở mà không có chúng.|Không phòng bị\n \n Bạn phải vào trong mà chẳng có gì để tự vệ. Cẩn thận đấy.
+1380 Giao thiếu hàng\n \n Tuần này hàng giao không đủ. Bạn có thể thiếu vài món cần thiết!|Chỉ dùng âm thanh\n \n Chúng tôi có thêm vài thiết bị âm thanh. Lần này phải dựa vào đôi tai của bạn.|Mê công nghệ\n \n Chúng tôi bỏ hết đồ cổ lỗ rồi. Hợp đồng này chỉ dùng công nghệ!|Không bằng chứng\n \n Ma chẳng chịu hợp tác, nhưng chúng tôi tin bạn sẽ làm được.|Tận thế cận kề\n \n Thử thách khó nhất với tốc độ di chuyển bình thường. Chúc may mắn.
+1385 Chậm mà chắc\n \n Ma tuy chậm nhưng đang giận dữ. Luôn cảnh giác!|Săn ảnh siêu nhiên\n \n Bạn có máy quay, ánh sáng và âm thanh. Tìm ra loại ma đi!|Trốn tìm – Cực hạn\n \n Ma muốn chơi một trò. Tốt nhất bạn nên trốn đi.|Phát sáng trong đêm\n \n Một số thiết bị đã hỏng. Mong rằng chỗ còn lại đủ để bạn nhìn đường.|Cảm giác quen thuộc\n \n Có gì đó thật hoài niệm, phải không?
+1390 Bắt được rồi!\n \n Ma sẽ đuổi bạn ngay lập tức. Chạy thôi!|Bạn được cấp miễn phí bộ trang bị riêng cho thử thách. Chúc may mắn!
+1399 Hoàn hảo siêu nhiên|Đã giành mọi cúp|Giành mọi cúp
+1483 Kinh nghiệm thực tế|Đã hoàn thành hợp đồng đầu tiên|Hoàn thành hợp đồng đầu tiên|Tân binh|Đã hoàn thành 10 hợp đồng|Hoàn thành 10 hợp đồng|Chuyên nghiệp
+1490 Đã hoàn thành 50 hợp đồng|Hoàn thành 50 hợp đồng|Ông trùm|Đã hoàn thành 100 hợp đồng|Hoàn thành 100 hợp đồng|Tiền lẻ|Đã tiêu $1|Tiêu $1|Tiền đầy túi|Đã tiêu $10,000
+1500 Tiêu $10,000|Hái ra tiền|Đã tiêu $50,000|Tiêu $50,000|Vung tay quá trán|Đã tiêu $100,000|Tiêu $100,000|Tự lực|Đã hoàn thành huấn luyện|Hoàn thành huấn luyện
+1510 Vượt chỉ tiêu|Đã hoàn thành 50 mục tiêu phụ|Hoàn thành 50 mục tiêu phụ|Chúng ở đây|Đã chứng kiến Poltergeist dùng năng lực|Chứng kiến Poltergeist dùng năng lực|Mồi nhử|Đã bị Banshee giết|Để Banshee giết bạn|Bậc thầy thoát hiểm
+1520 Đã thoát khỏi Revenant|Thoát khỏi Revenant|Tận số
+1525 Thợ săn đồng|Đã giành cúp Tận thế đồng|Giành cúp Tận thế đồng|Thợ săn bạc|Đã giành cúp Tận thế bạc
+1530 Giành cúp Tận thế bạc|Thợ săn vàng|Đã giành cúp Tận thế vàng|Giành cúp Tận thế vàng|Đồ thiết yếu|Đã mở mọi thiết bị bậc 1|Mở mọi thiết bị bậc 1|Đồ nghề|Đã mở mọi thiết bị bậc 2|Mở mọi thiết bị bậc 2
+1540 Trang bị tận răng|Đã mở mọi thiết bị bậc 3|Mở mọi thiết bị bậc 3|Không tì vết|Đã hoàn thành điều tra hoàn hảo|Hoàn thành điều tra hoàn hảo|Đạo diễn|Đã tạo độ khó tùy chỉnh|Tạo độ khó tùy chỉnh|Tận tâm
+1550 Đã hoàn thành 30 nhiệm vụ ngày|Hoàn thành 30 nhiệm vụ ngày|Tận tụy|Đã hoàn thành 10 nhiệm vụ tuần|Hoàn thành 10 nhiệm vụ tuần|Người thách đấu|Đã hoàn thành thử thách tuần|Hoàn thành thử thách tuần|Đương đầu thử thách|Đã hoàn thành thử thách tuần 5 lần
+1560 Hoàn thành thử thách tuần 5 lần|Bất chấp thử thách|Đã hoàn thành thử thách tuần 10 lần|Hoàn thành thử thách tuần 10 lần|Bảng sự kiện|Xem thử thách, nhiệm vụ và sự kiện|Đã có bảng sự kiện mới|Thời gian còn lại|Sự kiện|Tiến độ
+1570 Yêu cầu|Địa điểm|Giai đoạn|Phần thưởng
+1575 Thẻ cá nhân|Sự kiện Trăng máu
+1579 Thẻ Trăng máu|Thẻ nâng cấp
+1585 THỬ THÁCH TẬN THẾ
+1597 Thử thách kiểm lâm
+1606 =
+1611 Thành tựu|Thợ săn|Thợ săn thành tựu
+1616 =
+1620 Thẻ và huy hiệu sự kiện|Cúp sự kiện có thể nâng cấp|Mục tiêu cá nhân|Thẻ sự kiện ánh kim|Nâng cấp cúp|Mục tiêu cộng đồng|Điểm đội Trăng máu|Điểm đội dịp lễ|Điểm đội Phục sinh|Phòng Phasmophobia
+1630 Tiến trình|Dữ liệu tiến trình|Cài đặt|Dữ liệu cài đặt|Không thể lưu.
+1636 Đồng ý.
+1638 Di chuyển / Đi ngang|Xoay / Nhấn để ngồi
+1640 Giọng nói|Cầm / Thả|Tương tác|Bảng xếp hạng|Top 10|Hiện tại|Hạng|Tên điều tra viên|Điểm
+1650 Đóng góp điểm sự kiện
+1661 Anh hùng thung lũng|Tự ngắm|Xóa dữ liệu lưu?|Xóa dữ liệu lưu|Hủy|Tiếng thét siêu nhiên|Tiếng thở siêu nhiên|EMF cấp 5|Ma xuất hiện
+1670 Ma đang săn|Âm thanh siêu nhiên|Phản hồi qua máy liên lạc|Đồ chơi bị ám|Tiếng cười siêu nhiên|Tiếng rên siêu nhiên|Tiếng nói siêu nhiên|Tiếng thì thầm siêu nhiên|Tiếng hét này chẳng bình thường chút nào|Sao nó lại thở như thế?
+1680 Có tín hiệu rồi!|Hình như nó vừa xuất hiện...|Nó tấn công chúng tôi...|Âm thanh này có gì đó kỳ lạ...|Nó nói qua máy liên lạc!|Thứ đó vừa nói à?|Nó đang vui... hay phát điên?|Có lẽ nó đang đau|Nó đang cố giao tiếp|Nó nói gì vậy?
+1690 Tổng kết|Phần cứng|Yêu cầu VR|Yêu cầu micrô|Phong cách chơi|Thư giãn|Nghiêm túc|Nhập vai|Phong cách chơi|Độ khó
+1700 Yêu cầu|Thư giãn|Nghiêm túc|Nhập vai|Mặc định|Tùy chỉnh|Thử thách|=|Micrô|Tốc độ con trỏ ảo
+1710 Đã thấy đốm sáng ma!|Người gác sóng|Đại sứ AHA|CAMERA AN NINH|MÁY QUAY|CAMERA ĐEO ĐẦU|XOAY|GHI|ĐÊM|THU PHÓNG
+1720 ĐÃ CHỌN|MẤT TÍN HIỆU|=|=
+1726 Mã thiết bị|Kết nối tốt!|Đang liên hệ Twitch...|Truy cập https://www.twitch.tv/activate
+1730 Không thể khởi động Twitch Drops|Đăng nhập thành công!|Không thể liên kết Twitch|Đã liên kết thành công với Twitch|Hết thời gian|Đã hủy!|Ghi tư liệu
+1738 Ma trong mờ|Bóng dáng méo mó...
+1740 Ma bóng đen|Cái bóng này không bình thường|Dạng sương|Thứ đó đuổi theo tôi!|Đèn nhấp nháy|Đèn không ổn định...|Cửa di chuyển|Cửa tự di chuyển!|Tác động lên lửa|Nó đang điều khiển ngọn lửa!
+1750 Lửa tắt|Nó thổi tắt rồi|Nhiệm vụ thử thách|Chụp ảnh UV độc nhất|Ghi tư liệu độc nhất về ma|Ghi tư liệu độc nhất|Video đã quay|Âm thanh đã thu|Tư liệu|Tư liệu ảnh
+1760 Tư liệu video|Tư liệu âm thanh|Độc nhất|Trùng lặp
+1765 Tư liệu\n Hãy ghi lại các hiện tượng siêu nhiên bằng ảnh, video và âm thanh. Một số hiện tượng ghi được bằng nhiều thiết bị. Tư liệu độc nhất đáng giá hơn tư liệu trùng lặp!|Chụp ảnh ma độc nhất|Giữ độ tỉnh táo trung bình từ 25% trở lên|Hoàn thành hợp đồng trong vòng 10 phút|Quay được ma
+1770 Chụp 3 ảnh độc nhất bằng máy ảnh|Quay 3 video độc nhất bằng máy quay|Ghi 2 âm thanh siêu nhiên độc nhất bằng máy ghi âm|Chụp máy đo EMF khi có tín hiệu|Ghế bập bênh|Tiếng kẽo kẹt thật rợn người|Đài radio|Nhạc nghe không ổn...|Vật bị ném|Nó ném thứ này!
+1780 Tư liệu|Thử thách|Bóng đèn nổ|Nó làm nổ bóng đèn!|Phát hiện chuyển động|Nó kích hoạt cảm biến chuyển động!|Dấu tay Obake|Nó đang biến hình ư...?|Nhạc biến dạng|Giữ nút Dùng
+1790 Có gì đó dập tắt lửa...|Thánh giá nhà nguyện|Sáu thành một...|Thánh giá treo tường|Điềm chẳng lành...|Tận thế|Phím đã dùng cho|Trùng phím|Ma biến hình|Nó đổi hình dạng!
+1800 Thần chết|Nông phu|Khảo sát nông trại
+1804 Thẻ và huy hiệu nông trại|=|=|=|Kỷ niệm|Hệ số sự kiện
+1810 Sự kiện|Cựu binh|Quà đăng nhập!|=|=|=
+1820 Người đăng ký|Đứa con giáo phái|Điểm đội Crimson Eye|Thẻ Crimson Eye 2025|Sự kiện Crimson Eye
+1828 Thẻ và huy hiệu Du mục|Du mục
+1831 Ma trong máy|Đại gia|Hảo ngọt|Hư|Ngoan|=|=|MÙA LỄ '22|MÙA LỄ '23
+1840 =|PHỤC SINH '23|PHỤC SINH '24|=|=
+1846 =
+1848 =
+1850 Máy đo EMF đạt cấp 5|Thấy bóng ma trong vùng sáng D.O.T.S.|Dùng đèn UV tìm dấu ngón tay, bàn tay hoặc dấu chân.|Nhiệt kế chỉ dưới 0°C / 32°F.|Thấy đốm sáng trôi qua máy quay ở chế độ nhìn đêm.|Ma viết vào sổ ma viết.|Nghe tiếng đáp qua máy liên lạc sau khi hỏi.
+1858 Sự kiện|Hướng dẫn|Hướng dẫn sự kiện
+1862 Địa điểm biến đổi
+1864 Cách kiếm điểm
+1866 Phần thưởng
+1870 Kiếm điểm
+1872 Phần thưởng|Thẻ Winter's Jest '25|Thẻ Krampus|Thẻ sự kiện ánh kim|Mẹo điều tra của GHD
+1878 Lính đồ chơi
+1911 Hoạt ảnh nhập vai
+1916 Tùy chỉnh|Tùy chỉnh diện mạo
+1960 Râu
+1966 Khuyên mày
+1968 Khuyên tai
+1970 Khuyên mũi
+1972 Khuyên môi
+1974 Trang điểm
+1976 Kính
+1978 Nhẫn tay trái
+1980 Nhẫn tay phải
+1982 Vòng tay
+1984 Dây chuyền
+1986 Chưa chọn|Chưa chọn vật phẩm|Khuyên và trang điểm|Chưa chọn khuyên hoặc trang điểm
+1990 Kính và trang sức|Chưa chọn kính hoặc trang sức|Đồ đội đầu|Chưa chọn đồ đội đầu|Không có|Chưa chọn huy hiệu thăng hạng|Không có|Chưa chọn huy hiệu đặc biệt|Thẻ khởi đầu
+2132 CĂN CHỈNH CHIỀU CAO
+2151 Để nhận diện loại ma đang đối mặt, bạn cần hiểu điểm mạnh và điểm yếu của từng loại.\n \n Cẩm nang này sẽ giúp bạn biết cách sống sót.
+2172 Phasmophobia của Alan Wake|=|của|=|Kiếm điểm cộng đồng|Kiếm điểm cá nhân|Làm lộ Từ ngữ Quyền năng|Tìm búp bê và giải đố
+2187 PHASMOPHOBIA <br> tác giả <br> Alan Wake
+2233 Điểm sự kiện Alan Wake|Điểm sự kiện|Bùa Alan Wake|Từ ngữ Quyền năng|Bao đựng thẻ
+2243 Phần thưởng!
+2260 Tiếng búp bê|Điều gì khiến nó lên tiếng?|Tiếng gấu bông|Con gấu phát ra tiếng!
+2269 Cầu dao|Nó làm nhảy cầu dao!|Vòi sen mở|Nó mở vòi sen!|Ô đồ 1|Ô đồ 2|Ô đồ 3|Ô đồ 4|Xem đồng hồ|Vật đã tìm thấy
+2314 EMF cấp 5|Chỉ số tăng vọt!
+2331 Kết nối|Màu huy hiệu cũ|Chọn màu cho huy hiệu cũ
+2354 Họa tiết huy hiệu cũ|Chọn họa tiết huy hiệu cũ
+2371 Chỉ định loại ma xuất hiện|Hệ số x0 vô hiệu hóa tiến trình. Mọi thiết bị đều được bảo hiểm toàn bộ.|Bật/tắt|Bằng chứng
+2396 Mức chất lượng|Chế độ nâng độ phân giải|=|Hậu kỳ không gian và thời gian
+2400 Chế độ mù màu|Mù đỏ|Yếu đỏ|Mù lục|Yếu lục|Mù lam|Yếu lam|Mù màu hoàn toàn|Giảm cảm nhận màu|Nhìn thẳng và nhấn [KeyInput-icon] để tiếp tục
+2410 Cực cao|Tùy chỉnh|Gió mạnh|=|=
+2419 Camera trực tiếp|Mời bạn bè|Bạn đã mất kết nối với máy chủ.|Không kết nối được máy chủ.|Ngọn lửa đã tắt...|Màu tâm ngắm|Thích nghi ánh sáng
+2444 Âm thanh vòm|Không có thiết bị|Sự kiện|Hướng dẫn|Độ tỉnh táo của đội|Thư giãn
+2450 Nghiêm túc|Nhập vai|Sắp ra mắt|Nhấn|Giữ|Dùng|Chạm|Nhấp|Di chuyển
+2463 Chuột|Bàn phím|Nút trái|Nút phải|Con lăn|Phím cách|=|=|=|Nhấn phím bất kỳ|Gán phím '[x]'. Đang chờ trục...|Đang chờ nút...|Nhấn chuột trái|Nhấn chuột phải|Nhấn con lăn|Nhấn phím cách|Nhấn Enter
+2480 Nhấn Shift|Nhấn Ctrl|Giữ chuột trái|Giữ chuột phải|Giữ chuột giữa|Giữ phím cách|Giữ Enter|Giữ Shift|Giữ Ctrl|Đang chờ thao tác
+2490 Nhấn Shift trái|Nhấn Shift phải|Giữ Shift trái|Giữ Shift phải|Ngắt kết nối|Que dò xương|Que dò cơ bản bằng gỗ và đồng. Phạm vi hẹp hơn bậc cao nhưng vẫn hữu ích để khoanh vùng vị trí xương trên bản đồ lớn.|Cầm que, đứng yên và nhìn quanh. Hai que chéo nhau khi bạn quay về hướng có xương. Khi đã vào đúng phòng, chúng luôn bắt chéo dù bạn quay hướng nào.|Que bằng đồng chất lượng cao, có độ chính xác và phạm vi tốt hơn que gỗ.|Ngoài chỉ hướng, que còn cho biết bạn có ở đúng tầng không. Nếu ở ngay trên hoặc dưới xương, que sẽ nghiêng về sàn hoặc trần. Khi ở xa hoặc đúng tầng, que ngừng nghiêng.\n\nNhớ đứng yên khi dùng!
+2500 Que dò thủ công quấn thêm dây đồng và đính pha lê. Vừa đẹp vừa hữu dụng!|Que chỉ chính xác hướng có xương từ xa hơn. Khi bạn ở ngay trên hoặc dưới xương, que sẽ nghiêng về sàn hoặc trần. Que không nghiêng khi ở đúng tầng.\n\nBạn có thể vừa đi vừa dò hướng.
+2510 Giao tiếp với ma|Các câu tiếng Anh có thể khiến ma phản ứng\n\nCan you speak to us – Hãy nói với chúng tôi\nOpen a door – Mở cửa đi\nGive us a sign – Cho một dấu hiệu\nShow us your presence – Hãy hiện diện\nThrow something – Ném gì đi\nTurn this on – Bật cái này\nTurn this off – Tắt cái này\nClose a door – Đóng cửa đi|Máy liên lạc với ma, bảng cầu cơ và bàn tay khỉ còn có các câu lệnh riêng.|Hiện diện|Tương tác|Môi trường|Cửa|Đèn và đồ vật|Mở lệnh thoại
+2530 Tay trái|Tay phải|Trái|Phải|Giữa|Vị trí
+2673 Dùng bảng bên trái để bỏ phiếu cho một hoặc nhiều hợp đồng. Nếu hòa, game sẽ chọn ngẫu nhiên trong số các hợp đồng đồng phiếu.
+2695 =|=
+2698 Mở hộp Krampus và hoàn thành mục tiêu để kiếm điểm.\n\nGiúp phân loại trẻ ngoan và trẻ hư bằng cách bỏ đúng quà vào túi Krampus. Biết đâu bạn cũng được tặng quà...
+2711 Áo len lễ hội
+2713 Hộp Krampus|Chỉ mua những món đã chọn và đã mở khóa.|Mua các món đã chọn?|Hướng dẫn|Mua tất cả và lưu|Nhạc siêu nhiên|Nhạc tự phát...|Gấp đôi XP

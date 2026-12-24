@@ -1,0 +1,87 @@
+1 Để trải nghiệm trọn vẹn, hãy đeo tai nghe và dùng trò chuyện thoại trong game.|Phasmophobia có nhận diện giọng nói. Hãy đặt micrô bạn muốn dùng làm micrô mặc định của Windows.|Nhấn phím bất kỳ để tiếp tục|Tiếp tục chơi ngoại tuyến?|Giữ chế độ ngoại tuyến
+8 Nhấn [KeyInput-icon] để tiếp tục|Nhấn [KeyInput-icon] để tiếp tục
+12 Thử lại|Chơi mạng|Chơi đơn|Đang kết nối|Chơi|Huấn luyện|Cửa hàng|Tùy chọn|Đội ngũ phát triển
+21 Thoát|XP cần có|Thống kê|Nhiệm vụ ngày|Nhiệm vụ tuần|Hằng ngày|Hằng tuần|Ngày|Tiền
+30 Chọn ngôn ngữ|Cảnh báo nhạy cảm với ánh sáng|Trò chơi có ánh sáng nhấp nháy.\n \n Một số ít người có thể bị co giật khi nhìn thấy hình ảnh nhất định, bao gồm đèn nhấp nháy hoặc các họa tiết trong trò chơi. Ngay cả người chưa từng bị co giật hay động kinh cũng có thể mắc chứng động kinh nhạy cảm với ánh sáng mà chưa được chẩn đoán.\n \n Nếu có bất kỳ triệu chứng nào, hãy ngừng chơi ngay và hỏi ý kiến bác sĩ.|=|Thỏa thuận cấp phép người dùng cuối (EULA)
+35 Để thiết lập nhận diện giọng nói, hãy mở cài đặt giọng nói của Windows và kiểm tra xem đã cài gói giọng nói tiếng Anh chưa.|Hãy đặt micrô bạn đang dùng làm micrô mặc định của Windows.|Chấp nhận|Từ chối|Thông báo
+40 Máy của bạn có thể chưa đạt cấu hình tối thiểu. Xem trang cửa hàng để biết thêm chi tiết.|Nhập mã phòng riêng|Tiếp|Tham gia|Dán|Quay lại|Bỏ qua|Sửa|Thành công|Đã khóa
+50 Số lượng|Đặt lại dữ liệu lưu|CẢNH BÁO! Toàn bộ tùy chọn, cấp độ, thiết bị và tiến trình sẽ bị đặt lại vĩnh viễn. Chỉ thực hiện nếu bạn muốn chơi lại từ đầu. Bạn chắc chắn chứ?|Bộ lọc|Chú thích|Chưa thêm thiết bị|Thiết bị bạn đã thêm|Không thể chơi mạng khi ngoại tuyến|Ngoại tuyến|Nền tảng này không cho phép chơi chéo
+60 Kết nối mạng|Thao tác này không thể hoàn tác.\n \n Bạn chắc chắn chứ?|Thăng hạng|Thăng hạng để mở khóa huy hiệu và chủ đề thẻ mới.\n \n CẢNH BÁO!\n \n Bạn sẽ mất toàn bộ tiền, thiết bị và nâng cấp. Bạn sẽ phải lên cấp lại từ đầu.|Hệ thống cấp độ 2.0
+66 Chúc mừng! Bạn đã mở khóa các tùy chỉnh sau.|Màu sắc|Hình nền|Họa tiết
+70 Lưu|Lưu huy hiệu vĩnh viễn|Sau khi lưu, bạn sẽ không thể sửa huy hiệu nữa.\n \n Bạn chắc chắn chứ?|Tùy chỉnh huy hiệu cũ|Huy hiệu thăng hạng|Huy hiệu đặc biệt|Chủ đề thẻ|Thực tập sinh|Tân binh|Điều tra viên
+80 Thám tử tư|Thám tử|Kỹ thuật viên|Chuyên gia|Nhà phân tích|Đặc vụ|Điều phối viên|Ủy viên|Sĩ quan|Phóng viên
+90 Giám đốc|Tên|Trạng thái|Ngân quỹ|Hạng|=|Nhà ngoại cảm|Họa sĩ|Ma mùa lễ|Thợ săn trứng
+100 Phù thủy nhà nghỉ|Diệt người tuyết|Thần rừng|Người gác hải đăng|Người lái đò âm phủ|Cao thủ tận thế|Bậc thầy tận thế|Huyền thoại tận thế|Kiểm lâm|Bệnh nhân
+110 Nhà sưu tầm|Người triệu hồi|Hộ thần mùa đông|Thiết bị đã được trả lại cho bạn.|Không tìm thấy phòng. Hãy kiểm tra khu vực máy chủ, mã mời, cài đặt chơi chéo và bản cập nhật.|Chưa sao chép mã|Không kết nối được với Unity Gaming Services. Hãy thử khởi động lại game, cho phép game qua tường lửa hoặc dùng VPN. Mã lỗi|Máy chủ không thể mở khóa huy hiệu. Hãy chơi thêm một hợp đồng.|Phiên xác thực Steam đã hết hạn. Hãy kiểm tra đồng hồ hệ thống.|Đã khôi phục bản sao lưu đám mây
+120 Không thể kết nối máy chủ thoại|Không tạo được phòng|Bạn bị chặn vào phòng này. Hãy chọn phòng khác.|Bạn đã bị đuổi khỏi phòng.|Viveport không thể xác thực. Đang mở chế độ ngoại tuyến.|Phát hiện gian lận cấp độ. Tiến trình của bạn đã bị xóa. Hãy đọc quy tắc ứng xử để tránh bị cấm chơi.|Huy hiệu đã bị gỡ vì bạn chưa mở khóa.|Bạn chưa đăng nhập PlayStation™Network.|Bạn chưa đăng nhập Xbox Network.|Không thể kết nối với Unity Gaming Services. Hãy khởi động lại game hoặc cho phép game qua tường lửa.
+130 Hãy cập nhật Phasmophobia để dùng dịch vụ trực tuyến.|Hãy cập nhật hệ thống để dùng dịch vụ trực tuyến.|Lỗi không xác định khi kết nối dịch vụ trực tuyến.|Lỗi kết nối PlayStation™Network.|Lỗi kết nối Xbox Network.
+140 Không vào được phòng, hãy thử lại.|Phòng đã đầy.|Không gửi được lời mời, hãy thử lại.
+144 Không kết nối được máy chủ|Đã xảy ra lỗi, hãy thử lại
+152 Danh sách phòng|Làm mới|Tạo phòng công khai|Tạo phòng|Người chơi|Phòng|Tên phòng|Chọn độ khó
+160 Sao chép cài đặt từ|Chọn khu vực|Chọn hợp đồng|Bỏ phiếu cho một hoặc nhiều hợp đồng|Bỏ phiếu hợp đồng|Ngẫu nhiên|Bất kỳ|Sẵn sàng|Rời phòng|Đổi
+170 Bắt đầu|Chưa chọn hợp đồng|Đến cửa hàng và cầm bảng kẹp giấy để thêm thiết bị!|Danh sách thiết bị|Độ khó|Chơi mạng|Chơi đơn|Chọn việc|Sẵn sàng|Hủy sẵn sàng
+180 Chọn hợp đồng|Chọn|Thêm|Mua|Tổng số vật phẩm|Thêm thiết bị vào danh sách|Kho cá nhân|Công khai|Riêng tư|Số người tối đa
+190 Ngôn ngữ ưu tiên|Chơi chéo|Đang bật chơi chéo với các nền tảng khác|Tất cả|Thiết bị chính|Thiết bị phụ|Bản đồ nhỏ|Bản đồ vừa|Bản đồ lớn
+211 Số người đề xuất|Thiết bị đề xuất|Không có
+224 Hợp đồng|Chọn độ khó|Nghiệp dư|Trung cấp|Chuyên nghiệp|Ác mộng
+230 Điên loạn|Tận thế|Thử thách|Tùy chỉnh
+234 Dành cho thợ săn ma mới vào nghề!\n \n - Chuẩn bị lâu\n - Có nhiều thời gian trốn khi cuộc săn bắt đầu\n - Cuộc săn ngắn\n - Thuốc hồi nhiều tỉnh táo\n - Nếu chết, được hoàn nửa giá trị thiết bị đã mất
+235 Trải nghiệm săn ma tiêu chuẩn\n \n - Thời gian chuẩn bị vừa phải\n - Thời gian trốn vừa phải\n - Cuộc săn dài vừa phải\n - Thuốc hồi một phần tỉnh táo\n - Cầu dao ban đầu tắt\n - Ít chỗ trốn hơn\n - Nếu chết, được hoàn một phần giá trị thiết bị đã mất
+236 Dành cho thợ săn ma giàu kinh nghiệm\n \n - Ma hiếm khi đổi phòng\n - Không có thời gian chuẩn bị\n - Ít thời gian trốn khi bắt đầu săn\n - Cuộc săn dài\n - Thuốc hồi ít tỉnh táo\n - Cầu dao ban đầu tắt\n - Rất ít chỗ trốn
+237 Thử thách cho những tay săn giỏi nhất\n \n - Ma giấu một loại bằng chứng\n - Ma đôi khi đổi phòng\n - Không có thời gian chuẩn bị\n - Ít thời gian trốn\n - Cuộc săn dài\n - Mỗi mạng chết kéo dài cuộc săn\n - Thuốc hồi rất ít tỉnh táo\n - Cầu dao ban đầu tắt\n - Gần như không có chỗ trốn
+238 Bạn đủ can đảm chứ?\n \n - Ma giấu hai loại bằng chứng\n - Không có vật phẩm bị nguyền\n - Ma đổi phòng thường xuyên hơn\n - Không có thời gian chuẩn bị, khởi đầu ít tỉnh táo hơn\n - Ít thời gian trốn, dấu tay nhanh biến mất\n - Cuộc săn dài và kéo dài thêm khi có người chết\n - Thuốc hồi cực ít tỉnh táo\n - Cầu dao ban đầu tắt\n - Gần như không có chỗ trốn|Tùy chọn
+240 Âm thanh|Điều khiển|Đồ họa|Cài đặt PC|Cài đặt VR|Áp dụng|Âm lượng tổng|Âm lượng thoại|Micrô|Thiết bị phát âm thoại
+250 Nhận diện giọng nói|Ngưỡng giọng nói|Chế độ micrô|Giọng nói|Văn bản|Giọng hệ thống|Đầu vào micrô hiện tại|Độ nhạy kích hoạt giọng nói|Khử ồn|Nhấn để nói
+260 Tự bật khi nói|Bật/tắt|Hãy nói|Đang nghe|Đã nghe thấy bạn!|Thử|Hỗ trợ ngôn ngữ giọng nói của bạn|Chưa hỗ trợ ngôn ngữ giọng nói này|Đặt micrô bạn muốn dùng làm micrô mặc định trên Windows.|Khác
+270 Trợ năng|Đổi màu|Màu người chơi 1|Màu người chơi 2|Màu người chơi 3|Màu người chơi 4|Màu con trỏ|Con trỏ mặc định|Độ đậm con trỏ|Làm nổi con trỏ
+280 Độ đậm khi làm nổi|Cỡ con trỏ|Đặt lại màu|Ngôn ngữ|Văn bản|Giọng nói|Nhận diện giọng nói|Chế độ nhận diện giọng nói|Chính sách quyền riêng tư Unity|Phân tích
+290 Mở|Từ chối tham gia|Cổng thay thế|=|Tiếng Việt|Đồ họa|Ánh sáng bầu trời|Chất lượng sương|Tùy chỉnh độ nét|Độ nét
+300 Bóng đổ|Độ phân giải bóng|Độ phân giải vân bề mặt|Lọc dị hướng|Hậu kỳ|Siêu nét|Chất lượng|Cân bằng|Hiệu năng|Tắt
+310 Bật|Sắc|Mềm|Rất thấp|Thấp|Trung bình|Cao|Rất cao|Một nửa|Toàn bộ
+320 Một phần tư|Một phần tám|Đổ bóng môi trường|Quầng sáng|Khử răng cưa|Chất lượng MSAA|Chất lượng SMAA|Chất lượng TAA|GPU không tương thích|Chế độ nhập vai
+330 Thích nghi ánh sáng|Chiếu sáng không gian màn hình|Phản chiếu thời gian thực|Độ phân giải|Chế độ hiển thị|Ánh sáng thể tích
+337 Góc nhìn|Đồng bộ dọc|Độ sáng
+340 Cửa sổ|Toàn màn hình|Độ nhạy ngắm|Phản chiếu không gian màn hình|Độ sáng con trỏ|Đảo trục X|Đảo trục Y|Rung đầu|Nhiễu hạt|Quang sai màu
+350 Nhòe chuyển động|Chế độ chạy nhanh|Chế độ ngồi|Thuận tay trái|Di chuyển|Chế độ xoay|Tốc độ xoay|Liên tục|Dịch chuyển|Theo nấc
+360 Vị trí thắt lưng|Xoay tay cầm trục X|Xoay tay cầm trục Y|Xoay tay cầm trục Z|Căn chỉnh chiều cao|Căn chỉnh|Căn chỉnh để chiều cao nhân vật khớp với bạn ngoài đời. Chỉ người chơi khác trong phòng mạng mới thấy thay đổi này.\n \n Hãy đứng thẳng rồi nhấn nút Căn chỉnh bên dưới.|Vị trí dụng cụ|Vai|Thắt lưng
+370 Kết xuất theo điểm nhìn|Mất kết nối|Đang khởi tạo|Đang đến...|Mẹo|Đừng ở trong bóng tối quá lâu|Lắng nghe tiếng động từ xa|Ở nơi có ánh sáng để giữ tỉnh táo|Dùng thiết bị để tìm ma và bằng chứng|Đọc nhật ký để biết thêm chi tiết
+380 Dùng màn hình trong xe để tìm ma|Chạy chưa chắc đã là cách hay nhất|Cẩn thận trong bóng tối, ma có thể cảm nhận được bạn|Ma có thể bám theo nạn nhân trong bóng tối|Ma có thể nhắm vào người ở nơi sáng quá lâu|Cẩn thận lời nói, ma đang nghe đấy|Tổng kết|Tiền công hợp đồng|Mục tiêu 1|Mục tiêu 2
+390 Mục tiêu 3|Mục tiêu 4|Bằng chứng xương|Thưởng điều tra|Thưởng điều tra hoàn hảo|Ảnh|Ván tùy chỉnh|Bảo hiểm|Không nhận được XP|Tổng
+400 Tổng × hệ số độ khó|Tiếp tục|Xác định đúng loại ma|Cửa hàng thiết bị|Chi phí|Đang có|Số lượng|Bật|Thêm|Gỡ
+410 Nâng cấp|Các nâng cấp|Hạ cấp|Cửa hàng / Kho|Cửa hàng
+416 Bộ trang bị|Bộ trang bị|Bộ trang bị nhanh
+420 Quản lý thiết bị
+422 Cửa hàng quần áo|Thuộc tính|Tạo hoặc vào phòng để xem thiết bị trên xe|Xe tải|Bật bộ trang bị|Tắt bộ trang bị|Đặt lại bộ trang bị
+430 Tiền bổ sung đồ tiêu hao|Tiền bổ sung toàn bộ|Tự thêm|Tự mua|Lưu bộ trang bị|Thông tin vật phẩm|Đã thêm vào hợp đồng|Thiết bị hợp đồng|SL|Tên
+440 Bậc|Yêu cầu|Đã chọn|Có thể nâng cấp|Đến cửa hàng|Đã khóa|Yêu cầu|Không đủ tiền mua bộ trang bị|đã bị khóa
+450 Giá|Số tiền cần để mua thiết bị|Kho
+454 Tóm tắt
+456 Thông tin thêm
+459 Mua hoặc bán|Chuyển thiết bị lên xe
+462 Ô trên xe
+464 Đổi bậc
+466 Tùy chỉnh bộ trang bị
+468 Thông báo
+470 Thiết bị trong bộ
+472 Xe tải
+474 Bật bộ trang bị
+476 Chỉnh hàng loạt
+478 Chỉnh độ sáng
+480 Xác nhận|Máy đo EMF|Đèn pin|Máy ảnh|Bật lửa|Nến|Đèn UV|Thánh giá|Máy quay|Máy liên lạc với ma
+490 Muối|Bó xô thơm|Chân máy|Đèn pin mạnh|Cảm biến chuyển động|Máy ghi âm|Cảm biến âm thanh|Nhiệt kế|Thuốc hồi tỉnh táo|Sổ ma viết
+500 Máy chiếu D.O.T.S.|Micrô parabol|Que phát sáng|Camera đeo đầu|Dụng cụ tạo lửa|Đèn lửa|Thuốc hồi tỉnh táo|Hương trừ tà|Thiết bị đeo đầu
+635 Tính năng chính|Chất lượng âm thanh|Tỉ lệ phản hồi|Điện tử|Màn hình
+640 Có thể đặt|Tỉ lệ tương tác|Phạm vi (m)|Các phạm vi (m)|Thời gian giữa hai lần chụp|Chất lượng ảnh|Nhiễu siêu nhiên|Độ chính xác|Báo âm|Chỉ khoảng cách
+650 Chỉ hướng|Đèn báo|Thời gian chiếu UV|Đèn tỏa|Đèn rọi|Hẹp|Rộng|Cường độ|Cầm tay|Quét
+660 Số lần dùng|Thời lượng (giây)|Thời lượng (phút)|Chống nước|Vùng cảm biến|Các vùng cảm biến|Đường thẳng|Hình nón|Hình tròn|Hai bên
+670 Ngăn một cuộc săn bị nguyền|Giảm mất tỉnh táo (%)|Tốc độ lấy mẫu|Thời gian hồi tỉnh táo (giây)|Tăng tốc chạy (giây)|Làm chậm ma khi săn (giây)|Chặn ma khi săn (giây)|Điều khiển xoay|Khả năng bị hất đổ|Ô đeo đầu
+680 Nhìn đêm|Tiêu hao|Độ ổn định|Kháng nhiễu siêu nhiên|Làm mù ma khi săn (giây)|Rọi hẹp|Rọi rộng|Cảm biến toàn vùng|Cảm biến rộng|Cảm biến hai bên
+690 Cảm biến thẳng|Cảm biến hẹp|Mục tiêu phụ|MỘT SỐ MỤC TIÊU CHỈ HOÀN TẤT KHI RỜI ĐI|Mục tiêu|Tôi đã điều tra thêm. Có vẻ con ma này tên là|Có vẻ nó đáp lại tất cả mọi người.|Có vẻ nó chỉ đáp lại người ở một mình.|Chưa rõ nó đáp lại người ở một mình hay cả nhóm. Bạn phải tự tìm hiểu.|Bạn có thể gọi tên để chọc giận nó và kích thích hoạt động siêu nhiên.
+700 Hãy xem nhật ký và ghi lại mọi bằng chứng bạn tìm được.|Phát hiện ma bằng cảm biến chuyển động|Tìm dấu hiệu siêu nhiên bằng máy đo EMF|Chụp ảnh ma|Dùng hương trừ tà thanh tẩy khu vực gần ma|Dùng thánh giá ngăn ma săn đuổi|Một thành viên chứng kiến hiện tượng ma xuất hiện|Xác định loại ma đang đối mặt|Khiến ma thổi tắt đèn lửa|Thu âm thanh siêu nhiên bằng micrô parabol
+710 Một thành viên thoát khỏi ma trong cuộc săn|Dùng hương trừ tà xua ma khi nó đang đuổi theo ai đó|Đưa độ tỉnh táo trung bình xuống dưới 25%|Cảm biến chuyển động|Cảm biến 1|Cảm biến 2|Cảm biến 3|Cảm biến 4|Cường độ|Cảm biến âm thanh
+720 Nhịp tim|Tổng hoạt động|Thời gian (giây)|Bàn phím bật/tắt nhìn đêm|Chuột đổi camera|Xoay camera
+750 EMF cấp 5|Máy liên lạc với ma|Tia UV|Đốm sáng ma|Chữ ma viết|Nhiệt độ âm|Chưa phát hiện|Tương tác|Bảng cầu cơ|Hộp nhạc
+760 Bài Tarot|Vòng triệu hồi|Gương bị ám|Búp bê Voodoo|Bàn tay khỉ|Dấu tay|Dấu chân|Muối bị giẫm|Xương|Ma
+770 Thi thể|Nước bẩn|Ma qua D.O.T.S.|Thánh giá cháy|Chỉ số EMF|Chìa khóa gara|Chìa cửa chính|Chìa tầng hầm|Chìa khóa xe|Loại ma
+780 Góc xoay|Mua|Bán|Hướng di chuyển|Đầu|Tay cầm|Trình đơn|Rời ván|Có|Không
+790 Bạn chắc chắn chứ?|Đồng ý|Giữ|Bật/tắt|Cách nắm cửa|Cách cầm|Bật|Tắt|Hiển thị trên màn hình phụ|Độ tỉnh táo của đội

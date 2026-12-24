@@ -1,0 +1,83 @@
+199 Nơi mọi chuyện bắt đầu. Báo cáo đầu tiên về hiện tượng siêu nhiên đến từ đây. Căn nhà nhỏ này ẩn giấu nhiều bí mật hơn vẻ bề ngoài.
+200 Căn nhà ấm cúng này giờ còn là chốn nương náu của cả người chết.|Tòa nhà này từng chứng kiến nhiều cái chết. Ai đã bán nó để tìm thêm nạn nhân?|Một ngôi nhà cổ xinh đẹp giữa rừng. Tiếc là chẳng ai nghe thấy tiếng cư dân chạy trốn trong tuyệt vọng.|Trang trại bỏ hoang từ lâu giữa nơi đồng không mông quạnh. Ai biết thứ gì vẫn đang rình rập bên trong?|Bệnh viện tâm thần rộng lớn này vẫn còn thứ gì đó giữa đống đổ nát và mạng nhện. Có người nói vẫn nghe thấy tiếng thét.
+205 Ngôi trường hẻo lánh đã bị bỏ hoang suốt nhiều thập kỷ sau những cái chết bất thường.|Đóng cửa gần đây sau những cái chết bí ẩn, nhà tù này giờ giam giữ những thực thể siêu nhiên.|Một căn nhà mới xây giữa khu dân cư lâu đời. Người ta đồn bên dưới có thứ gì đó không thuộc về thế giới này.|Khu cắm trại đã phải sơ tán khi những câu chuyện ma bên đống lửa trở thành sự thật.|Một gia đình trẻ vừa chuyển đến ngọn hải đăng bỏ không từ lâu. Có điều, ai đó đã ở đây trước họ.|Chúng tôi đã chuẩn bị một nhà kho để bạn rèn luyện kỹ năng săn ma.
+214 Chúng tôi vừa nhận tin địa điểm này có thể bị ám.|Có người báo đã nhìn thấy ma ở đây.|Đội trước đã thất bại. Giờ đến lượt bạn hoàn thành công việc.|Chủ nhà gọi sáng nay. Nghe cô ấy kể, có vẻ một con ma nguy hiểm đang ám nơi này.|Một người bạn gửi thư nói rằng chắc chắn có hoạt động siêu nhiên ở đây.|Hãy thu thập thật nhiều bằng chứng để đội trừ ma có thể xử lý sau đó. Bạn sẽ nhận thêm thông tin khi đến nơi.
+220 Hãy đến đó thu thập thật nhiều bằng chứng để đội trừ ma tiếp quản khi bạn rời đi. Chi tiết sẽ có khi bạn đến.|Mau đến đó lấy bằng chứng cho đội trừ ma. Chúng tôi sẽ báo thêm khi bạn đến nơi.|Quan sát thật kỹ và thu thập càng nhiều bằng chứng càng tốt cho đội trừ ma. Chi tiết sẽ có khi bạn đến.|Vụ này có vẻ nguy hiểm. Hãy cẩn thận, thu thập bằng chứng rồi rời đi thật nhanh. Sẽ có thêm thông tin khi bạn đến.
+336 Tạo hiệu ứng tia sáng nhìn thấy được trong không khí.
+1263 Các đối tác Phasmophobia chính thức cùng đội ngũ quản trị, điều hành, hỗ trợ cộng đồng, biên dịch và thử nghiệm.
+1392 Nhấn DÙNG để bật rồi quét quanh nơi ma hoạt động. Quan sát xem có bóng ma hiện ra không.|Bút laser cầm tay phát chùm hồng ngoại hẹp.|ĐẶT máy ở nơi ma thường đi qua rồi quan sát vùng sáng hồng ngoại!|Máy chiếu đặt cố định tạo vùng sáng hình cầu, giúp tìm bằng chứng D.O.T.S. dễ hơn.|ĐẶT máy lên tường để tự bật và quét một vùng rộng. Đứng gần quan sát bằng chứng D.O.T.S.!|Máy chiếu quét một cung rộng, rất phù hợp với phòng lớn!|Hoàn thành thử thách Halloween năm nay.
+1574 Xác định đúng loại ma và sống sót
+1577 Trăng máu đang lên. Hãy chung sức điều tra và nhận phần thưởng sự kiện!|Cùng cộng đồng\n \n - Xác định đúng loại ma\n - Hoàn thành mục tiêu phụ\n - Chụp ảnh các tượng tìm thấy\n \n Sau mỗi giai đoạn, tương tác với bàn thờ máu trong kho để nhận quà.
+1581 Cúp Trăng máu\n Thời tiết Trăng máu sau sự kiện|Trở thành người gác hải đăng|Linh hồn người chết đuối ám ngọn tháp vừa sơ tán. Bạn có thể giải cứu Point Hope không?|Thẻ và huy hiệu Người gác hải đăng
+1586 Tận thế đã bắt đầu. Bạn có thể sống sót không?
+1588 Cúp, thẻ và huy hiệu Cao thủ tận thế
+1590 Tận thế vẫn tiếp diễn. Bạn đã sẵn sàng đón thử thách khó hơn chưa?
+1592 Cúp, thẻ và huy hiệu Bậc thầy tận thế
+1594 Thử thách khó nhất chúng tôi từng đưa ra. Chúc may mắn!
+1596 Cúp, thẻ và huy hiệu Huyền thoại tận thế
+1598 Các khu cắm trại có thể bị bỏ hoang vĩnh viễn. Chúng tôi cần bạn giúp!|Thẻ và huy hiệu Kiểm lâm|Sinh tồn tại Sunny Meadows|Bạn sẽ chinh phục mê cung này hay bị mắc kẹt bên trong?|Thẻ và huy hiệu Bệnh viện tâm thần
+1604 Chứng minh thực lực bằng cách hoàn thành mọi thành tựu.|Thẻ và huy hiệu Thợ săn thành tựu
+1607 Năm nay bạn ngoan hay hư? Krampus đang đến...|Cùng cộng đồng\n\n- Xác định đúng loại ma\n- Hoàn thành mục tiêu phụ\n- Mở các hộp Krampus tìm thấy\n\nĐộ khó càng cao càng được nhiều điểm!\n\nSau mỗi giai đoạn, tương tác với cây trong kho để nhận quà.|Thẻ Krampus|Cúp Krampus
+1614 Thể hiện thực lực bằng cách thu thập mọi thành tựu.|Khám phá và hoàn thành mọi thành tựu.
+1617 Phá tan kế hoạch của Thần rừng.|Cùng cộng đồng\n\n- Xác định đúng loại ma\n- Hoàn thành mục tiêu phụ\n- Tìm và làm lộ tay sai của rừng\n\nQuấy rầy chúng sẽ thay đổi hành vi của Thần rừng. Phước lành hay lời nguyền đây?|Địa điểm sự kiện thay đổi mỗi ngày!
+1637 Không thể mở cài đặt người chơi.
+1649 Điểm mỗi người bao gồm điểm chơi đơn và chơi đội.\n\nVí dụ, nếu bốn người chỉ làm hợp đồng cùng nhau thì cả bốn có cùng điểm trên bảng xếp hạng.
+1651 =|Ngăn chặn âm mưu của Thần rừng.|Cùng cộng đồng\n\n- Xác định đúng loại ma\n- Hoàn thành mục tiêu phụ\n- Tìm và làm lộ tay sai của rừng\n\nCẩn thận, chúng có thể mang đến phước lành hoặc lời nguyền!|Địa điểm sự kiện thay đổi mỗi ngày!
+1737 Hãy thu thập tư liệu độc nhất để nhận thưởng cao nhất. Thử ghi lại các hiện tượng sau.\n\nẢnh\n- Chữ ma viết\n- Thánh giá cháy\n- Các dạng hiện hình của ma\n\nVideo\n- Cửa và đồ vật chuyển động\n- Đốm sáng ma\n- Đèn nhấp nháy\n\nGhi âm\n- Âm thanh siêu nhiên\n- Ma khi săn hoặc hiện hình\n- Phản hồi qua máy liên lạc với ma
+1803 Các thực thể siêu nhiên đã chiếm trang trại. Hãy đến điều tra!
+1816 Địa điểm sự kiện thay đổi mỗi ngày!|Cùng cộng đồng\n \n - Xác định đúng loại ma\n - Hoàn thành mục tiêu phụ\n - Tương tác với các tượng tìm thấy|Trăng máu đang lên. Hãy cùng các điều tra viên khác đối phó với thế lực đang trỗi dậy.
+1825 Chạm vào thứ này có thể là một ý tồi...|Khám phá Nell's Diner|Quán ăn này còn nhiều điều bí ẩn hơn vẻ ngoài...
+1830 Một quán ăn ấm cúng giữa nơi hoang vắng. Không phải thực khách nào cũng còn sống.
+1857 Nơi này còn nhiều bí mật đang chờ bạn khám phá...
+1861 Khi mùa thay đổi, các sự kiện mới sẽ mang đến thử thách và phần thưởng đặc biệt.
+1863 Mỗi ngày, một số địa điểm sẽ thay đổi theo sự kiện. Hãy xem bảng hợp đồng.
+1865 Nhận diện ma, tương tác với vật phẩm sự kiện và hoàn thành mục tiêu để kiếm điểm.
+1867 Chung sức với các điều tra viên khác để đạt mục tiêu cộng đồng và mở khóa phần thưởng.|=|Winter’s Jest đã đến, cái lạnh đang len lỏi khắp nơi...\n
+1871 Mở các hộp đồ chơi của Krampus và hoàn thành mục tiêu để kiếm điểm.\n\nGiúp phân loại trẻ ngoan và trẻ hư bằng cách bỏ đúng quà vào túi Krampus. Biết đâu bạn cũng được tặng quà...
+1877 1. Xem hợp đồng trên bảng.\n2. Luôn chuẩn bị đầy đủ.\n3. Thu thập bằng chứng nhanh và hiệu quả.\n4. Ghi lại mọi thứ bằng ảnh, video và âm thanh.\n5. Khi chơi đội, hãy thường xuyên liên lạc.\n6. Nếu mất điện, hãy tìm cầu dao.\n7. Khi gặp nguy hiểm, bình tĩnh tìm chỗ trốn ngay.\n\nThực thể siêu nhiên nguy hiểm và khó lường. Hãy luôn thận trọng!\n\nGhost Huntin’ Distribution không chịu trách nhiệm về hư hại thiết bị hay tổn thương thể chất và tinh thần trong lúc điều tra.\n\nChúc bạn săn ma vui vẻ!
+1886 Xác định đúng loại ma tại Tanglewood Drive 50 lần và sống sót.
+1888 Dân ngoại ô|Kẻ bị săn
+1892 Nỗi kinh hoàng đan xen|Tanglewood đã bị bỏ trống từ lâu, nhưng có thứ gì đó vẫn ẩn nấp bên trong. Bạn xử lý được những cư dân mới này chứ?|Thẻ và huy hiệu Dân ngoại ô|Người mở đường
+1898 Áo thun Cursed Hollow 2026
+1900 Mặt nạ Cursed Hollow 2026
+1902 =|Giáo phái Cursed Hollow đã trở lại. Hãy ngăn chúng lại!|Cùng cộng đồng\n\n- Xác định đúng loại ma\n- Hoàn thành mục tiêu phụ\n- Tìm và làm lộ tay sai của rừng\n\nTương tác với chúng rất rủi ro. Bạn sẽ nhận phước lành hay lời nguyền?|Địa điểm sự kiện thay đổi mỗi ngày!|Ngoại trang Cursed Hollow|Ngoại trang nhận được sẽ xuất hiện trong mục Tùy chỉnh.|Nhà thiên văn
+1912 Bật hoạt ảnh nhập vai?|Cảnh báo! Chuyển động camera khi nhân vật chết có thể gây buồn nôn trong VR. Vẫn bật hoạt ảnh nhập vai?|Cảnh báo! Lần thăng hạng tiếp theo sẽ tăng hạng nhưng không mở thêm ngoại trang. Vẫn tiếp tục?|Giữ cò 2 giây để căn chỉnh.
+1964 Tóc vuốt ngược hiện đại|Kiểu vuốt ngược hiện đại.
+2005 Tiêu $100,000 để đạt thành tựu Vung tay quá trán.
+2026 Hoàn thành thử thách Tận thế I.|Hoàn thành thử thách Tận thế II.|Hoàn thành thử thách Tận thế III.|Hoàn thành thử thách Người gác hải đăng.
+2031 Hoàn thành thử thách Kiểm lâm.|Hoàn thành thử thách Sinh tồn tại Sunny Meadows.|Hoàn thành mọi thành tựu.
+2036 Hoàn thành thử thách Khảo sát nông trại.
+2041 Hoàn thành thử thách Khám phá Nell's Diner.
+2130 Áo len dệt|Giữ ấm khi điều tra.
+2133 Trong mục Tùy chỉnh, bạn có thể đổi nhân vật, trang phục, thẻ và huy hiệu.|Một số món có thể thay đổi màu sắc hoặc vị trí.|Khi chọn xong, nhấn Lưu để lưu trang phục.|Mở khóa thêm trang phục và phụ kiện bằng cách lên cấp, thăng hạng và tham gia sự kiện.|Áo khoác jean có mũ|Thử phối với quần jean để có cả bộ đồng điệu.|Áo khoác da bomber
+2140 Chiếc áo khoác hợp với mọi trang phục.|Áo mưa|Săn ma bất kể nắng mưa.|Sơ mi cài nút|Đã liều mạng thì cũng phải thật lịch sự.|Áo nỉ có khóa|Một lựa chọn thoải mái để vào nhà ma.|Áo len mỏng|Len dệt mỏng, nhẹ và thoáng.
+2164 Hoàn thành thử thách Nỗi kinh hoàng đan xen.
+2166 Áo thun Nữ tư tế|Tham gia Twitch Drops để nhận áo.
+2183 Thẻ và huy hiệu The Manifestation|Bùa Đèn thiên thần|Trang phục của Alan Wake|Trang phục của Saga Anderson
+2197 Bình giữ nhiệt|Tìm bùa Bình giữ nhiệt trong sự kiện.|Linh vật Mr. Drippy|Tìm bùa Mr. Drippy trong sự kiện.|Hộp cơm|Tìm bùa Hộp cơm trong sự kiện.|Mặt nạ hươu|Tìm bùa Mặt nạ hươu trong sự kiện.|=
+2207 =
+2209 Đèn thiên thần
+2211 Áo vest của Alan Wake|Áo khoác mượn của một nhà văn.|Sơ mi của Alan Wake|Sơ mi mượn của một nhà văn.|Quần tây của Alan Wake|Mảnh ghép cuối để hoàn thiện bộ vest.|Áo len của Saga Anderson|Áo len của một điều tra viên tài giỏi.|Áo khoác FBI của Saga Anderson
+2220 Áo khoác của một điều tra viên tài giỏi.|Quần jean và bốt của Saga Anderson|Quần jean bền và bốt chống nước.|Nhà văn
+2226 Nhà tiên tri
+2229 Bóng đen
+2238 Giữ thẻ cá nhân chắc chắn và an toàn.|=
+2241 =
+2245 Dây chuyền Cursed Hollow 2026|Dây chuyền|Mèo ngầu
+2250 Người tìm nắng|Hoàn thành thử thách Nơi nghỉ của nghệ sĩ.|Hoàn thành thử thách Nơi nghỉ của nghệ sĩ.|Nơi nghỉ của nghệ sĩ|Những nghệ sĩ từng sống ở đây đã đi đâu? Hãy khám phá bí mật của họ.|Thẻ và huy hiệu Người tìm nắng|=
+2258 Mũ Kinetic Publishing|Tham gia chiến dịch Twitch Drops của Kinetic Publishing năm 2026.\n\nGHD không có liên hệ chính thức với nhóm này.
+2265 Linh hồn người chết đuối ám ngọn tháp vừa sơ tán. Bạn cứu được Point Hope chứ?|Các khu cắm trại có thể bị bỏ hoang vĩnh viễn. Chúng tôi cần bạn giúp!|Tanglewood đã bị bỏ trống từ lâu nhưng vẫn có thứ gì đó ẩn nấp bên trong. Bạn có thể xử lý những cư dân mới không?
+2375 Bùa kỷ niệm 6 năm Phasmophobia|Tham gia Twitch Drops kỷ niệm 6 năm Phasmophobia.\n\nGHD không có liên hệ chính thức với nhóm này.|Áo thun Sùng bái|Tham gia Twitch Drops của Crimson Eye 2026.|Áo thun Crimson Eye 2026
+2381 Người quan sát
+2384 =
+2386 Áo thun Crimson Eye 2026
+2388 =|Trăng máu đang đến gần. Giáo phái Crimson Eye dựng bàn thờ để tôn kính nó...|Cùng cộng đồng\n \n - Xác định đúng loại ma\n - Hoàn thành mục tiêu phụ\n - Tương tác với bàn thờ mặt trăng|Địa điểm sự kiện thay đổi mỗi ngày!|Ngoại trang Crimson Eye|Bùa Crimson Eye 2026|Thẻ và huy hiệu Người quan sát|Thẻ ánh kim và huy hiệu Người quan sát
+2426 Giữ L2 hoặc R2 trong 2 giây để căn chỉnh.
+2525 Tóc húi cua số 0|Cạo sát, thật sát.|Mũ GHD|Mũ Maple Lodge|Chiếc mũ kỷ niệm chuyến đi cắm trại đáng nhớ.
+2679 Áo kiểu|Áo dáng rộng có cổ.|Áo kiểu họa tiết|Áo dáng rộng có cổ và họa tiết.|Quần đùi túi hộp|Quần đùi lý tưởng để đựng đồ.|Quần đùi kaki|Quần đùi kaki cổ điển.|Quần lao động|Quần ống đứng bền chắc, sẵn sàng cho mọi công việc.|Nghệ sĩ vô danh
+2690 Hoàn thành thử thách Edgefield tái diễn.|Hoàn thành thử thách Edgefield tái diễn.|Edgefield tái diễn|Âm thanh lạc điệu vang khắp các phòng ở 42 Edgefield Road. Hãy tìm xem thứ gì đang chờ đợi...|Thẻ và huy hiệu Nghệ sĩ vô danh
+2697 Winter’s Jest đã đến, cái lạnh đang len lỏi khắp nơi...
+2699 Mỗi ngày Krampus sẽ đặt chân đến địa điểm khác!|Thẻ và huy hiệu Doom Sleigher|Bùa Winter's Jest 2026|Thẻ ánh kim Doom Sleigher|Ngoại trang Winter's Jest|=
+2706 Áo thun Winter's Jest 2026
+2708 =
+2712 Tham gia Twitch Drops trong Winter's Jest 2026.\n\nGHD không có liên hệ chính thức với nhóm này.

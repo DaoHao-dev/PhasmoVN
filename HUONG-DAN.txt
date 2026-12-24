@@ -1,0 +1,41 @@
+﻿PHASMOPHOBIA  /  VIỆT HÓA CÁ NHÂN
+Windows x64 • Steam 27442193 • Bản 2.2
+
+Mở PhasmoVN-2.2.exe. Ứng dụng dùng .NET Framework của Windows, không cần Python hay mạng để cài hoặc gỡ bản dịch.
+
+TRANG CHÍNH VÀ CÀI ĐẶT
+Bấm “Cài đặt” cạnh “Chơi qua Steam” để xem trạng thái bản dịch, chọn phông, kiểm tra thư mục game hoặc khôi phục bản gốc. Bấm mũi tên ở góc trên bên trái hoặc nhấn Esc để quay lại. Trong khi launcher ghi tệp, hãy đợi thao tác hoàn tất.
+
+ẢNH BÌA VÀ LOGO
+Dùng nút mũi tên dưới ảnh hoặc phím ← và → để chuyển cảnh. Cảnh mặc định là ngôi nhà trong sương được tạo riêng cho launcher. Cảnh thứ hai và logo lấy từ thư viện Steam. Cảnh cuối là rừng trăng. Nếu Steam chưa lưu ảnh, launcher chỉ hiện hai cảnh tự tạo. Chữ CAM và đồng hồ là chi tiết trang trí. Launcher không truy cập camera.
+
+Biểu tượng sóng ở góc trên bên phải bật hoặc tắt mưa trên cảnh ngôi nhà và hiệu ứng chuyển cảnh. Lần đầu mở, launcher dùng cài đặt chuyển động của Windows. Khi đổi cảnh hoặc hiệu ứng, lựa chọn được lưu ở %LOCALAPPDATA%\PhasmoVN\view.txt. Không cần cài lại bản dịch khi đổi launcher.
+
+LƯU Ý VỀ CHƠI MẠNG
+Kinetic Games liệt kê việc sửa tệp game trong các hành vi có thể bị cấm chơi mạng. Bản này có sửa tệp game. Hãy dùng để chơi đơn. Khôi phục bản gốc trước khi chơi mạng. Không có bảo đảm tránh bị cấm.
+https://www.kineticgames.co.uk/code-of-conduct
+
+CÀI VÀ CHƠI
+1. Đóng Phasmophobia và chờ Steam cập nhật xong. Cần khoảng 1,8 GB trống cho lần cài đầu tiên.
+2. Mở “Cài đặt”. Launcher tự tìm thư mục game. Nếu cần, bấm “Chọn thư mục” và chọn Phasmophobia.exe.
+3. Chọn “Sổ Tay Việt” để dùng bản có dấu với phông viết tay bổ sung. Rê chuột lên nút để xem mẫu trước khi cài. Khi hiện “Tiếng Việt · Sổ Tay Việt”, phông mới đã được thêm vào game.
+4. Nhấn Esc để về trang chính, rồi bấm “Chơi qua Steam”. Trong phần chọn ngôn ngữ văn bản của game, dùng English. Bản dịch thay nội dung của cột tiếng Anh, không tạo mục ngôn ngữ mới.
+5. Để bỏ phông bổ sung và giữ bản dịch có dấu, đóng game rồi chọn “Dùng phông cũ”. Nút “Không dấu” dùng cho trường hợp màn hình nào đó vẫn lỗi chữ. Luôn dùng launcher 2.2 để khôi phục sau khi chọn Sổ Tay Việt.
+
+PHÔNG SỔ TAY VIỆT
+Phông này bổ sung 80 chữ tiếng Việt vào Caveat đậm 600. Bản vá thêm phông dự phòng trong resources.assets cho Caveat-Variable Dynamic. Các chữ có sẵn trong phông chính của game vẫn được ưu tiên. Màn hình sử dụng bộ phông riêng có thể vẫn lỗi. Không cần cài TTF vào Windows.
+
+Phông đã qua kiểm tra 134 chữ tiếng Việt và 195 ký tự hiển thị trong bảng dịch ở các cỡ 16, 24, 32 và 60 px. Đã thử cài và khôi phục trên bản sao. Chưa kiểm tra trực tiếp mọi màn hình trong game.
+
+Nguồn Caveat của The Caveat Project Authors được phát hành theo SIL Open Font License 1.1. Xem OFL-Caveat.txt đi kèm.
+https://github.com/google/fonts/tree/main/ofl/caveat
+
+PHẠM VI
+Bản dịch thay 2.489 mục trong bảng ngôn ngữ của bản game này. Tên riêng, tên các loại ma, lệnh nhận diện giọng nói, phím và một số ký hiệu được giữ nguyên. Giọng nói và âm thanh không thay đổi. Nếu dùng nhận diện tiếng Anh, vẫn nói lệnh tiếng Anh. Văn bản nằm trong ảnh, EULA và nội dung tải riêng có thể vẫn là tiếng Anh. Một số mô tả đã được rút gọn.
+
+KHÔI PHỤC
+Đóng game rồi chọn “Cài đặt” → “Khôi phục bản gốc”. Launcher kiểm tra SHA-256 của bản sao trước khi ghi. Bản sao được giữ trong thư mục game tại PhasmoVN_Backup\27442193\resources.assets.bak. Không sửa hay xóa tệp này khi đang dùng bản dịch. Không tắt máy hoặc dừng launcher khi đang ghi.
+
+Nếu Steam cập nhật, tệp bị gián đoạn khi ghi, hoặc launcher báo không tương thích, không chép bản sao cũ vào game mới. Dùng Steam → Library → Phasmophobia → Properties → Installed Files → Verify integrity of game files để tải lại tệp phù hợp. Bản dịch cần được cập nhật cho bản game mới.
+
+Ứng dụng không sửa dữ liệu lưu, không cài trình nạp mod và không chạy cùng tiến trình game. Có thể đóng launcher khi đã cài xong.
